@@ -6,6 +6,8 @@ author_role: "Managing Executive: AI, M-PESA Africa (Vodacom FinTech Group); for
 date: "2026-11-29"
 updated: "2026-11-29"
 url: "https://njenga.ai/writing/the-test-is-the-teacher/"
+audio_url: "https://njenga.ai/audio/the-test-is-the-teacher.mp3"
+audio_duration: "18:07"
 companion_to: "https://njenga.ai/writing/africa-ai-bottleneck/"
 reading_time: "11 min"
 word_count: 2769

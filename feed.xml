@@ -5,7 +5,7 @@
   <link href="https://njenga.ai/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://njenga.ai/" rel="alternate" type="text/html"/>
   <id>https://njenga.ai/</id>
-  <updated>2026-11-29T09:00:00Z</updated>
+  <updated>2026-11-29T12:25:00Z</updated>
   <author>
     <name>Njenga Kariuki</name>
     <email>njenga@alumni.stanford.edu</email>
@@ -16,8 +16,9 @@
     <title>The Test Is the Teacher</title>
     <link href="https://njenga.ai/writing/the-test-is-the-teacher/" rel="alternate" type="text/html"/>
     <id>https://njenga.ai/writing/the-test-is-the-teacher/</id>
-    <updated>2026-11-29T09:00:00Z</updated>
+    <updated>2026-11-29T12:25:00Z</updated>
     <summary>AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns—and whether it can run at prices Africa can sustain.</summary>
+    <link rel="enclosure" href="https://njenga.ai/audio/the-test-is-the-teacher.mp3" type="audio/mpeg" length="13046425"/>
     <category term="Africa AI"/>
     <category term="AI Evaluation"/>
     <category term="Post-training"/>

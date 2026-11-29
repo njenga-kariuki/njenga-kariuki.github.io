@@ -1,6 +1,6 @@
-/* Flagship Essay Audio Edition Player (v4.2):
-   Ultra-slim Swiss hairline inline bar + synced 8-chapter markers + quiet sticky bottom dock while listening.
-   Clean, restrained, zero self-conscious voice boilerplate. */
+/* Flagship Essay Audio Edition Player (v4.8):
+   Ultra-slim Swiss hairline inline bar + synced chapter markers + quiet sticky bottom dock while listening.
+   Clean, restrained, zero self-conscious voice boilerplate. Supports any chaptered njenga.ai essay. */
 
 const D = document;
 const $ = (s, r = D) => r.querySelector(s);
@@ -58,7 +58,7 @@ function extractChapterSpeechText(chapterId) {
   const pieces = [];
   sec.querySelectorAll(':scope > p, :scope > .es-h2-wrap h2, :scope > h3, :scope > blockquote, :scope > ol.es-num-list li').forEach((el) => {
     const clone = el.cloneNode(true);
-    clone.querySelectorAll('button.cite, .sec-link').forEach((b) => b.remove());
+    clone.querySelectorAll('button.cite, a.cite, .sec-link').forEach((b) => b.remove());
     const t = clone.textContent.replace(/\s+/g, ' ').trim();
     if (t) pieces.push(t);
   });
@@ -89,6 +89,15 @@ export async function initEssayAudio({ live }) {
     host.hidden = true;
     return;
   }
+
+  const audioTitle = (probe.manifest && probe.manifest.title)
+    || host.dataset.audioTitle
+    || ($('#es-h1') && $('#es-h1').textContent.trim())
+    || 'Njenga Kariuki';
+  const ogImg = $('meta[property="og:image"]');
+  const audioArtwork = host.dataset.audioArtwork
+    || (ogImg && ogImg.getAttribute('content'))
+    || '../../og/africa-ai-bottleneck.png?v=3';
 
   const chapters = (probe.manifest && Array.isArray(probe.manifest.chapters) && probe.manifest.chapters.length)
     ? probe.manifest.chapters
@@ -181,6 +190,12 @@ export async function initEssayAudio({ live }) {
       const pct = Math.max(0, Math.min(100, (c.start / Math.max(1, duration)) * 100));
       return `<i style="left:${pct.toFixed(2)}%"></i>`;
     }).join('');
+
+    const cols = chapters.length % 4 === 0 ? 4
+      : chapters.length % 5 === 0 ? 5
+      : chapters.length % 3 === 0 ? 3
+      : 2;
+    chList.dataset.cols = String(cols);
 
     chList.innerHTML = chapters.map((c, idx) => `
       <li>
@@ -351,10 +366,10 @@ export async function initEssayAudio({ live }) {
     const ch = chapters[activeChapterIndex(currentTime)];
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
-        title: `Africa’s Hidden AI Bottleneck (${ch.num} · ${ch.title})`,
+        title: `${audioTitle} (${ch.num} · ${ch.title})`,
         artist: 'Njenga Kariuki',
         album: 'njenga.ai',
-        artwork: [{ src: '../../og/africa-ai-bottleneck.png?v=3', sizes: '1200x630', type: 'image/png' }],
+        artwork: [{ src: audioArtwork, sizes: '1200x630', type: 'image/png' }],
       });
       navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
       navigator.mediaSession.setActionHandler('play', () => play());
