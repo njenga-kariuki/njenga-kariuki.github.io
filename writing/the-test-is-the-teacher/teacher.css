@@ -31,7 +31,7 @@
 .tt-find { counter-reset: f; display: grid; gap: 0; margin: clamp(20px, 2.4vw, 30px) 0; max-width: var(--es-measure); border-top: 1px solid var(--ink); }
 .tt-find li { counter-increment: f; display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: 8px; padding: 13px 0 14px; border-bottom: 1px solid var(--rule); }
 .tt-find li::before { content: counter(f); font-size: 14px; color: var(--c-ink); font-weight: 500; padding-top: 3px; font-variant-numeric: lining-nums tabular-nums; }
-.tt-find b { display: block; font-size: clamp(17.5px, 0.25vw + 16.5px, 19px); line-height: 1.38; font-weight: 500; color: var(--ink); letter-spacing: -0.008em; }
+.tt-find b { display: block; font-size: clamp(17px, 0.2vw + 16px, 18px); line-height: 1.38; font-weight: 500; color: var(--ink); letter-spacing: -0.008em; }
 .tt-find span { display: block; margin-top: 4px; font-size: 15.5px; line-height: 1.55; color: var(--ink-2); }
 
 /* ---------------------------------------------------------------- inline citation numerals */
