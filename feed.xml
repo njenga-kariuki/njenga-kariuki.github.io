@@ -5,12 +5,41 @@
   <link href="https://njenga.ai/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://njenga.ai/" rel="alternate" type="text/html"/>
   <id>https://njenga.ai/</id>
-  <updated>2026-11-29T13:45:00Z</updated>
+  <updated>2026-11-29T17:15:00Z</updated>
   <author>
     <name>Njenga Kariuki</name>
     <email>njenga@alumni.stanford.edu</email>
     <uri>https://njenga.ai/</uri>
   </author>
+
+  <entry>
+    <title>Stress-Testing Frontier AI for Africa</title>
+    <link href="https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/" rel="alternate" type="text/html"/>
+    <id>https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/</id>
+    <updated>2026-11-29T17:15:00Z</updated>
+    <summary>I tested 28 AI models across six African economic sectors, ten languages, and four channels — chat, SMS, USSD, and phone calls — and tested US$10 open-model training. Five passed 90% of text tasks; only one held up across language and voice.</summary>
+    <category term="Africa AI"/>
+    <category term="African AI Benchmarks"/>
+    <category term="AI Evaluation"/>
+    <category term="Multilingual NLP"/>
+    <category term="African Speech Recognition"/>
+    <category term="USSD and SMS AI"/>
+    <category term="RLVR Post-Training"/>
+    <category term="AfriVal"/>
+  </entry>
+
+  <entry>
+    <title>Where Automated Evaluations Mislead and Cheap Adaptation Stops: A multi-channel study of 28 AI models on African frontline service work</title>
+    <link href="https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/" rel="alternate" type="text/html"/>
+    <id>https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/</id>
+    <updated>2026-11-29T17:15:00Z</updated>
+    <summary>19-page technical working paper with all 28-model tables, confidence intervals, 7-maker calibrated local-language fluency audit, 10-language speech recognition on 956 native recordings, USSD latency, SMS economics, and low-cost RLVR/GEPA adaptation study.</summary>
+    <link rel="enclosure" href="https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf" type="application/pdf" length="1861554"/>
+    <category term="Working Paper"/>
+    <category term="African AI Benchmarks"/>
+    <category term="AfriVal"/>
+    <category term="Open Replication Kit"/>
+  </entry>
 
   <entry>
     <title>The Test Is the Teacher</title>

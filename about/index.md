@@ -95,6 +95,8 @@ If AI halves a two-day step in a 10-day process, the customer waits nine days in
 - 2026 · US 12,586,583 · Patent · [Power state control of a device performing detection of voice in audio data](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12586583) · A wearable that learns when its wearer’s voice tends to start, and times its low-power sleep to match.
 - 2026 · Essay · [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · Africa lacks a shared, testable definition of what good AI looks like under local conditions.
 - 2026 · Technical note · [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) · AI models now learn a job by practicing against a test that marks every attempt.
+- 2026 · Essay · [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) · 28 AI models tested across six African economic sectors, ten languages, and four channels, plus US$10 open-model training.
+- 2026 · Working paper · [Where Automated Evaluations Mislead and Cheap Adaptation Stops](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) · 19-page technical paper ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf)) and open replication kit ([GitHub](https://github.com/afrival/afrival-study-2026)).
 
 ## Hands-on builds
 

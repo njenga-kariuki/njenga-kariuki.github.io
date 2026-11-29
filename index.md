@@ -109,6 +109,10 @@ Hands-on builds
 
 ## Writing
 
+Stress-Testing Frontier AI for Africa · November 2026 · Part 2 · 15 min read
+I tested 28 AI models across six African economic sectors, ten languages, and four channels — chat, SMS, USSD, and phone calls — and tested US$10 open-model training. Five passed 90% of text tasks; only one held up across language and voice.
+https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
+
 Africa’s Hidden AI Bottleneck · November 2026 · 7 min read
 Africa lacks a shared, testable definition of what good AI looks like under local conditions.
 https://njenga.ai/writing/africa-ai-bottleneck/
