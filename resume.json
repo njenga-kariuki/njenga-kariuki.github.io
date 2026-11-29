@@ -199,7 +199,7 @@
       "publisher": "njenga.ai · Zenodo (DOI: 10.5281/zenodo.24658654)",
       "releaseDate": "2026-11-29",
       "url": "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/",
-      "summary": "I tested 28 AI models across six African economic sectors, ten languages, and four channels — chat, SMS, USSD, and phone calls — and tested US$10 open-model training. Five passed 90% of text tasks; only one held up across language and voice."
+      "summary": "Five of 28 frontier and open AI models passed 90% of African text tasks. Only one held up once local language was graded and the customer phoned in."
     },
     {
       "name": "Stress-Testing Frontier AI for Africa: A Multi-Channel Study of 28 Models Across Languages, Voice, and Low-Cost Adaptation",

@@ -1,6 +1,6 @@
 ---
 title: "Stress-Testing Frontier AI for Africa"
-subtitle: "I tested 28 AI models across six African economic sectors, ten languages, and four channels — chat, SMS, USSD, and phone calls — and tested US$10 open-model training. Five passed 90% of text tasks; only one held up across language and voice."
+subtitle: "Five of 28 frontier and open AI models passed 90% of African text tasks. Only one held up once local language was graded and the customer phoned in."
 author: "Njenga Kariuki"
 date: "2026-11-29"
 updated: "2026-11-29"
