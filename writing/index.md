@@ -2,7 +2,7 @@
 
 Selected essays and published research on AI evaluation, AI sovereignty, product management, and global AI economics.
 
-- [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) (29 November 2026): Essay · Part 2 (15 min read).
+- [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) (29 November 2026): Essay · Part 2 (15 min read, 24 min audio).
   - Companion working paper: [Where Automated Evaluations Mislead and Cheap Adaptation Stops](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) (29 November 2026, 19-page [PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf), open replication kit at [github.com/afrival/afrival-study-2026](https://github.com/afrival/afrival-study-2026)).
 - [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) (22 November 2026): Essay (7 min read, 10 min audio).
   - Companion technical note: [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) (29 November 2026, 11 min read, 18 min audio).
