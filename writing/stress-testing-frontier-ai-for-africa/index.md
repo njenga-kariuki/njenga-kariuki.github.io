@@ -15,7 +15,7 @@ huggingface_dataset: "https://huggingface.co/datasets/AfriVal/afrival-study-2026
 working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
 replication_kit: "https://github.com/afrival/afrival-study-2026"
 reading_time: "15 min"
-word_count: 3441
+word_count: 3449
 topics:
   - Africa AI
   - African AI benchmarks
@@ -39,7 +39,7 @@ topics:
 
 # Stress-Testing Frontier AI for Africa
 
-*Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,441 words)*
+*Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
 
 > I tested 28 AI models on everyday work from six sectors that drive African economies, in ten languages, over chat, SMS, USSD and phone calls. Five passed at least 90% of the text-based service tasks (chat, SMS and USSD). Only one held up once the language was graded and the customer phoned in. This is what US$1,500 of testing and training shows, and what a benchmark people can trust would take.
 

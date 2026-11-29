@@ -2172,10 +2172,11 @@ In [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottlen
 
 ## Essay (Part 2): Stress-Testing Frontier AI for Africa
 URL: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
+Audio: https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3 (23:48, 8 chapters)
 
 # Stress-Testing Frontier AI for Africa
 
-*Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,441 words)*
+*Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
 
 > I tested 28 AI models on everyday work from six sectors that drive African economies, in ten languages, over chat, SMS, USSD and phone calls. Five passed at least 90% of the text-based service tasks (chat, SMS and USSD). Only one held up once the language was graded and the customer phoned in. This is what US$1,500 of testing and training shows, and what a benchmark people can trust would take.
 
@@ -2349,7 +2350,7 @@ If Part 1 was the argument, this is the field manual, and an open invitation.
 - **If you build African language or speech technology.** The speech results, the training recipe and the language audit are yours to use. If you are at Masakhane, Sunbird AI, Digital Umuganda or a university lab and want to co-own the native-speaker grading and the private test set for AfriVal, write to me.
 - **If you fund this field or build frontier models.** The highest-return investment in African AI today is not another demo. It is the US$15,000 to US$50,000 of human-graded, multi-channel evaluation that turns AI spending into delivery you can measure.
 
-The [technical paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf)) has the full tables for all 28 models with confidence intervals, the reader-panel adjustment, the speech results, the training study and the cost ledger. The [code, reader-panel harness, training scripts and open tasks, with their replies and grades](https://github.com/afrival/afrival-study-2026), are released under MIT and CC BY 4.0 licenses.
+The [technical paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf) · [DOI 10.5281/zenodo.24658654](https://doi.org/10.5281/zenodo.24658654)) has the full tables for all 28 models with confidence intervals, the reader-panel adjustment, the speech results, the training study and the cost ledger. The [code, reader-panel harness, training scripts and open tasks, with their replies and grades](https://github.com/afrival/afrival-study-2026) (also mirrored on [Hugging Face](https://huggingface.co/datasets/AfriVal/afrival-study-2026)), are released under MIT and CC BY 4.0 licenses.
 
 Every number here is computed from stored transcripts by that code. I conducted this entire study in a personal capacity, funded solely by myself. I designed and directed the study with AI coding and language models from several makers, under the same rules for every maker; the [paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/#appendix-e) has the full disclosure.
 
@@ -2366,14 +2367,14 @@ If you deploy AI in African markets, build local speech or language models, or w
 ## Working Paper: Stress-Testing Frontier AI for Africa: A Multi-Channel Study of 28 Models Across Languages, Voice, and Low-Cost Adaptation
 URL: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/
 PDF: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf
-Replication Kit: https://github.com/afrival/afrival-study-2026
+DOI: https://doi.org/10.5281/zenodo.24658654
 
 # Stress-Testing Frontier AI for Africa
 
 *A Multi-Channel Study of 28 Models Across Languages, Voice, and Low-Cost Adaptation*
 
 **Njenga Kariuki** · Independent · [njenga.ai](https://njenga.ai/) · ORCID [0009-0003-8191-2625](https://orcid.org/0009-0003-8191-2625) · hello@afrival.ai  
-Working paper · 29 November 2026 · Companion essay: [*Stress-Testing Frontier AI for Africa*](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/), Part 2 of [*Africa's Hidden AI Bottleneck*](https://njenga.ai/writing/africa-ai-bottleneck/) · Replication kit: [github.com/afrival/afrival-study-2026](https://github.com/afrival/afrival-study-2026)
+Working paper · 29 November 2026 · [DOI 10.5281/zenodo.24658654](https://doi.org/10.5281/zenodo.24658654) · Companion essay: [*Stress-Testing Frontier AI for Africa*](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/), Part 2 of [*Africa's Hidden AI Bottleneck*](https://njenga.ai/writing/africa-ai-bottleneck/) · [GitHub](https://github.com/afrival/afrival-study-2026) · [Hugging Face](https://huggingface.co/datasets/AfriVal/afrival-study-2026)
 
 ---
 
@@ -2840,7 +2841,7 @@ Table C1 lists all metered spend at public list prices. No model maker or operat
 
 **AI assistance.** Njenga Kariuki designed and directed this study using AI coding and language models from multiple makers for software, task construction, verification, synthetic prompts, grading, and editorial drafting. No AI model is an author. Credibility rests on symmetric rules applied identically to every maker: dual verification engines, own-maker-excluded reader panels adjusted for strictness, pre-run hashed manifests, and open release of code and data.
 
-**Reproducibility.** Every number in this paper is generated from stored transcripts by the released code at [github.com/afrival/afrival-study-2026](https://github.com/afrival/afrival-study-2026). Code is released under the MIT license; the open tasks, with their transcripts, grades and results, under CC BY 4.0, with Croissant metadata [26]. The private tasks are withheld to keep the test uncontaminated. Canary string: `AFRIVAL-CANARY-V1-8f4d2c91-a7e3-4b18-9c6d-2e5f1a8b3d04`.
+**Reproducibility.** Every number in this paper is generated from stored transcripts by the released code at [github.com/afrival/afrival-study-2026](https://github.com/afrival/afrival-study-2026), archived on Zenodo ([DOI 10.5281/zenodo.24658654](https://doi.org/10.5281/zenodo.24658654)) and mirrored on Hugging Face ([AfriVal/afrival-study-2026](https://huggingface.co/datasets/AfriVal/afrival-study-2026)). Code is released under the MIT license; the open tasks, with their transcripts, grades and results, under CC BY 4.0, with Croissant metadata [26]. The private tasks are withheld to keep the test uncontaminated. Canary string: `AFRIVAL-CANARY-V1-8f4d2c91-a7e3-4b18-9c6d-2e5f1a8b3d04`.
 
 # References
 
