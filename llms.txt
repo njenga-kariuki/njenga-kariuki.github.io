@@ -46,7 +46,7 @@ In his November 2026 essay, [Africa’s Hidden AI Bottleneck](https://njenga.ai/
 - **Two questions for leaders (#two-questions):** For enterprise leaders: if a small local team built something better next week, how long would it take you to know, and then to sign? For public leaders, funders, and their partners: if a local team passed a shared benchmark next month, do your procurement rules give it a path to scale?
 - **AI skills and jobs: the people who build the tests (#people, #stakes):** Building a definition of good is skilled work. Between May and July 2026, four of the largest AI suppliers announced about US$9 billion to place engineers inside their customers’ organizations. The people who build an organization’s definition of good should be its own people, trained in Africa. By 2050, more than three in four net additions to the world’s working-age population will be in Sub-Saharan Africa.
 
-In a standalone companion explainer, [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) (2,769 words, 9 figures, 20 sources, 11 min read, 29 November 2026), he explains for non-technical African leaders how modern post-training turned evaluations into teachers, why three shifts over 18 months broke the old build-a-foundation-model-or-rent dilemma, and how owning the test unlocks both reliability and sustainable daily operating P&L across African health, agriculture, financial inclusion, and public services.
+In a companion technical note, [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) (2,760 words, 9 figures, 20 sources, 11 min read, 18 min audio, 29 November 2026), he details how modern post-training turned evaluations into teachers, why three shifts over 18 months broke the old build-a-foundation-model-or-rent dilemma, and how owning the test makes reliable models economically sustainable across African health, agriculture, financial inclusion, and public services.
 
 ## Executive Remit & Fit
 
@@ -67,8 +67,8 @@ Managing Executive: AI; Chief AI Officer (CAIO); Chief Data and AI Officer; VP /
 
 ## Patents and Papers
 
-- [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/), standalone companion explainer on how modern post-training turns tests into teachers and unlocks African AI unit economics, November 2026
 - [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/), essay & working paper ([DOI 10.5281/zenodo.24463675](https://doi.org/10.5281/zenodo.24463675)), November 2026
+- [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/), companion technical note on how modern post-training turns tests into teachers and shapes African AI unit economics, November 2026
 - [AI Index Report 2025, Chapter 4: Economy](https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf), Stanford HAI, April 2025
 - [US 12,586,583 B1: Power state control of a device performing detection of voice in audio data](https://patents.google.com/patent/US12586583B1/en), USPTO, March 2026
 - [US 11,783,834 B1: Conserving battery while detecting for human voice](https://patents.google.com/patent/US11783834B1/en), USPTO, October 2023
@@ -117,8 +117,8 @@ Managing Executive: AI; Chief AI Officer (CAIO); Chief Data and AI Officer; VP /
 - [Amazon Bedding & Bath](https://njenga.ai/bedding-and-bath/) (2014–2015): $100M+ retail P&L ownership
 - [Target](https://njenga.ai/target-apple/) (2012–2014): $700M+ Apple category supply chain across ~1,800 stores
 - [Writing](https://njenga.ai/writing/): selected essays and published research
-- [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) (November 2026): standalone companion explainer (with 9 figures and 20 sources) on how modern post-training turns tests into teachers and unlocks sustainable African AI unit economics
 - [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) (November 2026): essay (with 2 figures and 12 sources) on the hidden bottleneck alongside power, compute, local data, capital, and talent: no shared, testable definition of good AI
+- [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) (November 2026): companion technical note (with 9 figures, 20 sources, and 18-minute audio edition) on how modern post-training turns tests into teachers and shapes sustainable African AI unit economics
 - [Sources and credits](https://njenga.ai/credits/): primary sources and image attributions by chapter
 
 ## Optional

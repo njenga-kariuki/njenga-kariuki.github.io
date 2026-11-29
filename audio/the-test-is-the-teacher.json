@@ -4,77 +4,77 @@
   "synthesized": true,
   "model": "eleven_multilingual_v2",
   "voice_isolated": true,
-  "duration": 1087.14,
+  "duration": 1073.81,
   "chapters": [
     {
       "id": "thesis",
       "num": "00",
       "title": "The short version",
       "start": 0.0,
-      "end": 99.47
+      "end": 97.9
     },
     {
       "id": "shift",
       "num": "01",
       "title": "Reading and teaching",
-      "start": 100.67,
-      "end": 168.94
+      "start": 99.1,
+      "end": 171.87
     },
     {
       "id": "why-now",
       "num": "02",
       "title": "Eighteen months",
-      "start": 170.14,
-      "end": 229.54
+      "start": 173.07,
+      "end": 235.02
     },
     {
       "id": "loop",
       "num": "03",
       "title": "How a test teaches",
-      "start": 230.74,
-      "end": 300.26
+      "start": 236.22,
+      "end": 301.19
     },
     {
       "id": "catch",
       "num": "04",
       "title": "What it teaches",
-      "start": 301.46,
-      "end": 415.14
+      "start": 302.39,
+      "end": 416.07
     },
     {
       "id": "teach-price",
       "num": "05",
       "title": "The price to teach",
-      "start": 416.34,
-      "end": 516.75
+      "start": 417.27,
+      "end": 514.98
     },
     {
       "id": "run-price",
       "num": "06",
-      "title": "Daily P&L and unlock",
-      "start": 517.95,
-      "end": 716.94
+      "title": "Daily running cost",
+      "start": 516.18,
+      "end": 711.32
     },
     {
       "id": "tools",
       "num": "07",
       "title": "Eight tools",
-      "start": 718.14,
-      "end": 864.1
+      "start": 712.52,
+      "end": 856.35
     },
     {
       "id": "limits",
       "num": "08",
       "title": "Where it stops",
-      "start": 865.3,
-      "end": 948.48
+      "start": 857.55,
+      "end": 939.7
     },
     {
       "id": "monday",
       "num": "09",
       "title": "What to do on Monday",
-      "start": 949.68,
-      "end": 1087.14
+      "start": 940.9,
+      "end": 1073.81
     }
   ]
 }

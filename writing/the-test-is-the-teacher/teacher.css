@@ -45,8 +45,7 @@ a.cite:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; borde
 
 /* ---------------------------------------------------------------- shared figures */
 .tt-fig { font-variant-numeric: lining-nums tabular-nums; }
-.tt-fig .rf-h { font-size: 15.5px; font-weight: 500; line-height: 1.32; color: var(--ink); }
-.tt-fig .ed-fig-cap { font-size: 12.5px; line-height: 1.48; color: var(--gray); margin-top: 8px; }
+/* Figure headings (.rf-h) and captions (.ed-fig-cap) inherit essay.css's 14px / 13px scale for cross-essay parity. */
 .tt-sub { margin-top: 4px; font-size: 13.5px; line-height: 1.45; color: var(--gray); }
 .tt-k { display: block; font-size: 12.5px; line-height: 1.3; color: var(--gray); }
 .tt-panel-k { font-size: 12.5px; line-height: 1.35; font-weight: 500; color: var(--gray); margin-bottom: 10px; }
@@ -162,7 +161,7 @@ a.cite:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; borde
 .tt-pnl-row b { position: relative; z-index: 1; font-size: 14px; font-weight: 500; color: var(--ink); white-space: nowrap; }
 .tt-pnl-row.warn .tt-bar { border-top-color: var(--warn); }
 .tt-pnl-row.warn b { color: var(--warn); }
-.tt-pnl-row.on .tt-l, .tt-pnl-row.on .tt-pnl-l { color: var(--ink); }
+.tt-pnl-row.on .tt-pnl-l { color: var(--ink); }
 .tt-pnl-row.on .tt-bar { border-top-color: var(--c); }
 .tt-pnl-row.on b { color: var(--c-ink); }
 

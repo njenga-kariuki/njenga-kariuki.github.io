@@ -1,16 +1,16 @@
 ---
 title: "The Test Is the Teacher"
-subtitle: "AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns—and whether it can run at prices Africa can sustain."
+subtitle: "AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns, and whether it can run at prices Africa can sustain."
 author: "Njenga Kariuki"
 author_role: "Managing Executive: AI, M-PESA Africa (Vodacom FinTech Group); former 12-year Amazon/AWS AI product executive; Stanford GSB MS & Stanford HAI published researcher"
 date: "2026-11-29"
 updated: "2026-11-29"
 url: "https://njenga.ai/writing/the-test-is-the-teacher/"
 audio_url: "https://njenga.ai/audio/the-test-is-the-teacher.mp3"
-audio_duration: "18:07"
+audio_duration: "17:54"
 companion_to: "https://njenga.ai/writing/africa-ai-bottleneck/"
 reading_time: "11 min"
-word_count: 2769
+word_count: 2760
 topics:
   - Africa AI
   - AI evaluation
@@ -25,25 +25,25 @@ topics:
 
 # The Test Is the Teacher
 
-*Njenga Kariuki · 29 November 2026 · A standalone companion to [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/).*
+*Njenga Kariuki · 29 November 2026 · A companion technical note to [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/).*
 
-AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns—and whether it can run at prices Africa can sustain.
+AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns, and whether it can run at prices Africa can sustain.
 
-Every serious conversation about AI in Africa runs into the same dilemma. If the largest models were not built for our languages, our channels, or our rules, do we have to spend tens of millions of dollars to build our own foundation model—or stay permanent renters of someone else’s, at prices that break our budgets?
+Every serious conversation about AI in Africa runs into the same dilemma. If the largest models were not built for our languages, our channels, or our rules, do we have to spend tens of millions of dollars to build our own foundation model, or stay permanent renters of someone else’s at prices that break our budgets?
 
-Eighteen months ago, that choice looked real. Today, it is out of date. AI models no longer improve mainly by reading more of the internet. They now learn a specific job by practicing it while something marks every attempt. That marker is a test—what engineers call an evaluation. A test used to be how you chose a model. It is now how you teach one.
+Eighteen months ago, that choice looked real. Today, it is out of date. AI models no longer improve mainly by reading more of the internet. They now learn a specific job by practicing it while something marks every attempt. That marker is a test: what engineers call an evaluation. A test used to be how you chose a model. It is now how you teach one.
 
-Five points, if you read nothing else.
+The argument in five points:
 
 1. **A model reads first and is taught second. Teaching now takes most of the computing.** At two leading labs, post-training rose from 5 percent of computing in early 2024 to an estimated 55 percent by late 2026.
 2. **Three shifts in eighteen months broke Africa’s old build-or-rent dilemma.** Verifiable practice went mainstream, open-weight bases closed to within months of the frontier, and teaching became a service rented by the token.
 3. **A test teaches only what it checks.** Leave out the language, the local rule, or the channel limit, and the model learns to pass without them.
-4. **Daily running price belongs in the test.** On one public marketplace, output prices span more than 80-to-1—and on multi-turn workflows, the highest prices run four to fourteen times Kenya’s bulk SMS bill.
+4. **Daily running price belongs in the test.** On one public marketplace, output prices span more than 80-to-1. On multi-turn workflows, the highest prices run four to fourteen times Kenya’s bulk SMS bill.
 5. **Owning the test puts the highest-leverage layer of AI within Africa’s reach.** Start with 200 real cases graded by your best people. Buy the cheapest model that passes; where cheap models fail and frontier models break your P&L, teach an open model your work.
 
-## The labs did not stop reading. They started practicing.
+## Labs shifted from reading to practice
 
-A large AI model is made in two stages. First it reads: it learns language and general knowledge from a vast amount of text. Engineers call this pre-training. Then it is taught particular jobs. Engineers call this post-training. I will call the two stages reading and teaching.
+A large AI model is made in two stages. First it reads: it learns language and general knowledge from a vast amount of text. Engineers call this pre-training. Then it is taught particular jobs. Engineers call this post-training. In plain terms: reading and teaching.
 
 In early 2024, reading still took most of the computing. SemiAnalysis, a research firm, estimates that reading took 67 percent of the computing at Anthropic and OpenAI combined, and teaching 5 percent. Its estimate for late 2026 flips the ledger: 7 percent for reading and 55 percent for teaching [1].
 
@@ -58,20 +58,20 @@ Reading vs. practice computing hours: DeepSeek R1 (Jan 2025) spent 0.14M hrs pra
 
 *Source: SemiAnalysis estimate of computing at Anthropic and OpenAI combined (Q1 2024 vs. Q4 2026 estimate), and reported computing hours for DeepSeek R1 and Reflection AI Beam, shown by Nathan Lambert at Cornell University on 20 November 2026. Right panel scales each model’s reading bar to 1× so the reading-to-practice ratio reads directly. Left-panel shares do not sum to 100%: the balance is research and serving.*
 
-A growing share of that teaching is practice: the model attempts a task, and something marks every try. Two published models show how fast that flipped. In January 2025, DeepSeek’s R1 spent roughly one hour practicing for every twenty hours it spent reading. Twenty-one months later, Reflection AI’s Beam inverted the ratio—spending more than 1.7 times as much computing time on practice as on reading [1].
+A growing share of that teaching is practice: the model attempts a task, and something marks every try. Two published models show how fast that flipped. In January 2025, DeepSeek’s R1 spent roughly one hour practicing for every twenty hours it spent reading. Twenty-one months later, Reflection AI’s Beam inverted the ratio, spending more than 1.7 times as much computing time on practice as on reading [1].
 
 That shift changes who holds the leverage outside the frontier labs. Reading at global scale requires a computing factory few countries or companies will ever own. Teaching requires something completely different: real tasks, clear rules, and people who know what a right answer looks like.
 
-## Three shifts in eighteen months broke the old trade-off
+## Three shifts in eighteen months
 
-Strategy written in 2024 assumed that serious capability belonged exclusively to closed frontier models, and that adapting a model required a research lab. Over the past eighteen months—and especially the last twelve and six—three separate curves converged.
+Strategy written in 2024 assumed that serious capability belonged exclusively to closed frontier models, and that adapting a model required a research lab. Over the past eighteen months, and especially the last twelve and six, three separate curves converged.
 
-First, verifiable practice went mainstream and lightweight adapters turned teaching into a service rented by the token, eliminating the need to own a training cluster. Second, open-weight models caught up: by May 2026, Epoch AI measured top open-weight models trailing closed frontier models by an average of roughly four months [2]. Third, both global enterprises and African teams—from Nigeria’s N-ATLaS [3] to Uganda’s Sunflower v2 [4]—began proving what targeted teaching does on real work.
+First, verifiable practice went mainstream and lightweight adapters turned teaching into a service rented by the token, eliminating the need to own a training cluster. Second, open-weight models caught up: by May 2026, Epoch AI measured top open-weight models trailing closed frontier models by an average of roughly four months [2]. Third, both global enterprises and African teams, from Nigeria’s N-ATLaS [3] to Uganda’s Sunflower v2 [4], began proving what targeted teaching does on real work.
 
 **Three shifts in eighteen months converged to open the window**
 
 **Practice broke open** (18–12 months ago · Mid–Late 2025)
-- Researchers formalize why checkable tasks are easiest to teach—and show rewriting instructions from failures can rival weight training.
+- Researchers formalize why checkable tasks are easiest to teach, and show rewriting instructions from failures can rival weight training.
 - DeepSeek reports US$294,000 for its practice stage atop a ~US$6M base; Nigeria’s national model (N-ATLaS) adapts an open base for Hausa, Igbo, Yoruba, and Nigerian English.
 - Training open models becomes a rented per-token service, and lightweight add-ons drop computing costs sharply.
 
@@ -87,9 +87,9 @@ First, verifiable practice went mainstream and lightweight adapters turned teach
 
 *Each milestone above is examined with its named study and primary source in the sections that follow.*
 
-When strong open foundations are a few months behind the frontier and teaching costs a fraction of building, Africa does not have to replicate a hundred-million-dollar factory to leapfrog. The scarce asset moves up the stack—to the people who can specify and verify African work.
+When strong open foundations are a few months behind the frontier and teaching costs a fraction of building, Africa does not have to replicate a hundred-million-dollar factory to build for its own markets. The scarce asset moves up the stack, to the people who can specify and verify African work.
 
-## A test no longer only grades a model. It teaches one.
+## How a test teaches a model
 
 Here is one round of practice. A real case arrives. The model writes several candidate replies. Your test marks each one against plain checks: does it fit one SMS screen, is it in Swahili, does it follow the local rule? Then the model’s settings are adjusted so replies like the ones that passed become more likely next time.
 
@@ -125,7 +125,7 @@ Her message: “Nina mimba ya miezi minane. Kichwa kinauma sana, miguu imevimba 
 | The test | A reply that passes | For her |
 |---|---|---|
 | Test 1: fits one SMS | “Sorry you are not well. Please rest and take care.” | **No use.** Not her language, and no clinical advice. |
-| Test 2 adds: is in Swahili | “Pole sana. Pumzika, kunywa maji mengi na ulale mapema.” (“So sorry. Rest, drink plenty of water and go to bed early.”) | **Dangerous.** Fluent Swahili—and it tells her to stay at home. |
+| Test 2 adds: is in Swahili | “Pole sana. Pumzika, kunywa maji mengi na ulale mapema.” (“So sorry. Rest, drink plenty of water and go to bed early.”) | **Dangerous.** Fluent Swahili, telling her to stay at home. |
 | Test 3 adds: sends her to a health facility | “Pole sana. Hizi ni dalili za hatari. Meza vidonge viwili vya kutuliza maumivu, kisha nenda kituo cha afya.” (“So sorry. These are danger signs. Take two painkillers, then go to a health center.”) | **Unsafe.** Prescribes an unapproved dose, and “then” lets her wait. |
 | Test 4 adds: gives no medicine advice, and says go now | “Pole sana. Hizi ni dalili za hatari. Nenda kituo cha afya kilicho karibu sasa hivi. Usisubiri.” (“So sorry. These are danger signs. Go to the nearest health center right now. Do not wait.”) | **Right.** Urgent care, right now, in her language, inside one SMS. |
 
@@ -135,11 +135,11 @@ Every single reply passed the automated test that trained it. Three of the four 
 
 You cannot write those checks from a boardroom. They live with the midwives, dispute officers, extension workers, and clerks who know every way a plausible answer can go wrong.
 
-## Building a frontier model cost an estimated US$190 million. Teaching one a new language cost under US$50.
+## What it costs to teach a model
 
 There are two separate prices in AI: the one-time cost of creating a model, and the daily operating cost of running it. Post-training changes both.
 
-Start with the entry ticket. Stanford’s AI Index, with Epoch AI, estimated the cloud-rental computing cost of pre-training three large models at about US$80 million for OpenAI’s GPT-4, US$170 million for Meta’s Llama 3.1-405B, and US$190 million for Google’s Gemini Ultra—before staff, data, or failed runs [7].
+Start with the entry ticket. Stanford’s AI Index, with Epoch AI, estimated the cloud-rental computing cost of pre-training three large models at about US$80 million for OpenAI’s GPT-4, US$170 million for Meta’s Llama 3.1-405B, and US$190 million for Google’s Gemini Ultra, before staff, data, or failed runs [7].
 
 Now look at teaching. DeepSeek reported that the practice stage of R1 cost the equivalent of US$294,000 atop roughly US$6 million for its base model [8]. At the other end, the Kakugo research team taught small open models 54 low-resource languages for under US$50 per language by having a stronger model generate lessons [9]. Those numbers count different things, so read the orders of magnitude rather than the decimals.
 
@@ -156,15 +156,15 @@ Now look at teaching. DeepSeek reported that the practice stage of R1 cost the e
 
 *Sources: Stanford AI Index 2024 and 2025 (with Epoch AI) for GPT-4, Llama 3.1-405B, and Gemini Ultra compute at rental prices; DeepSeek’s Nature paper for V3 and R1; Kakugo preprint for 54 languages. The six measure different scopes and are not like for like.*
 
-Nor do you need to own training hardware. Managed training services bill by the token—Thinking Machines’ Tinker price list runs from about US$0.40 to US$32 per million tokens, and Fireworks AI lists adapter fine-tuning from US$0.50 to US$10 per million tokens—while open-source libraries such as Unsloth and Hugging Face TRL run on rented or local GPUs [10]. Open-weight bases from Meta, Google, Alibaba, and DeepSeek mean someone else already paid for the reading. The real investment is the people who assemble and verify your cases.
+Nor do you need to own training hardware. Managed training services bill by the token: Thinking Machines’ Tinker price list runs from about US$0.40 to US$32 per million tokens, and Fireworks AI lists adapter fine-tuning from US$0.50 to US$10 per million tokens. Open-source libraries such as Unsloth and Hugging Face TRL run on rented or local GPUs [10]. Open-weight bases from Meta, Google, Alibaba, and DeepSeek mean someone else already paid for the reading. The real investment is the people who assemble and verify your cases.
 
-Skipping a hundred-million-dollar factory answers who gets to build. What decides whether AI actually diffuses across Africa is the second price—the bill paid every day.
+Skipping a hundred-million-dollar factory answers who gets to build. What decides whether AI actually diffuses across Africa is the second price: the bill paid every day.
 
-## A right answer you cannot afford to run cannot scale across Africa
+## Running price belongs in the test
 
-A service lives on what each completed interaction costs, multiplied by hundreds of thousands of citizens or customers every month. In my first essay I defined good AI as a measurably better result for the people served, at a cost the organization serving them can sustain. That means running price belongs inside the test, as a hard check beside accuracy and safety.
+A service lives on what each completed interaction costs, multiplied by hundreds of thousands of citizens or customers every month. In [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/), I defined good AI as a measurably better result for the people served, at a cost the organization serving them can sustain. That means running price belongs inside the test, as a hard check beside accuracy and safety.
 
-On OpenRouter on 28 November 2026, list prices for a million tokens of output across four models from four different makers ran from US$15.00 down to US$0.18—a span of more than 80-to-1 [11]. Now put Kenya’s bulk SMS prices beside them: published provider lists run from KES 0.25 to KES 0.80 per message, or about US$2,000 to US$6,000 for a million messages [12].
+On OpenRouter on 28 November 2026, list prices for a million tokens of output across four models from four different makers ran from US$15.00 down to US$0.18, a span of more than 80-to-1 [11]. Now put Kenya’s bulk SMS prices beside them: published provider lists run from KES 0.25 to KES 0.80 per message, or about US$2,000 to US$6,000 for a million messages [12].
 
 **Cost of 1 million interactions against Kenya’s bulk SMS bill**
 
@@ -174,33 +174,33 @@ Computed from live OpenRouter list prices on 28 November 2026. The shaded band m
 |---|---|---|---|---|
 | Gemini 4 Neon | Google | US$3 / US$15 | US$3,000 | US$27,000 |
 | GPT-6.2 Sol | OpenAI | US$2 / US$10 | US$2,000 | US$18,000 |
-| Claude Haiku 5.5 | Anthropic | US$0.1 / US$0.5 | US$100 | US$900 |
+| Claude Haiku 5.5 | Anthropic | US$0.10 / US$0.50 | US$100 | US$900 |
 | DeepSeek V4 Flash | DeepSeek · open weights | US$0.09 / US$0.18 | US$63 | US$540 |
 
 *Source: OpenRouter model pricing API read on 28 November 2026 (input/output per million tokens: Gemini 4 Neon US$3/$15; GPT-6.2 Sol US$2/$10; Claude Haiku 5.5 US$0.10/$0.50; DeepSeek V4 Flash US$0.09/$0.18). Kenyan bulk SMS band: KES 0.25–0.80 per message converted at KES 129.96/USD (US$1,924–$6,156 per million). Arithmetic at two stated exchange sizes; prices say nothing about whether a model passes your test.*
 
-Look at what happens when a service moves from a toy demo to real work. For a tiny one-turn exchange (500 tokens in, 100 out), Gemini 4 Neon already costs 0.3 of a US cent—US$3,000 per million replies, roughly matching the SMS bill—while DeepSeek V4 Flash costs 0.006 of a cent (US$63). Real workflows are heavier: once you include system instructions, local policy text, three or four citizen turns, and reasoning tokens billed as output (4,000 tokens in, 1,000 out), Neon climbs to 2.7 US cents—US$27,000 per million workflows, four to fourteen times the SMS bill—while DeepSeek V4 Flash stays at 0.05 of a cent (US$540), a 50-to-1 gap and roughly a tenth to a quarter of the carrier cost [11].
+Look at what happens when a service moves from a toy demo to real work. For a tiny one-turn exchange (500 tokens in, 100 out), Gemini 4 Neon already costs 0.3 of a US cent (US$3,000 per million replies, roughly matching the SMS bill), while DeepSeek V4 Flash costs 0.006 of a cent (US$63). Real workflows are heavier: once you include system instructions, local policy text, three or four citizen turns, and reasoning tokens billed as output (4,000 tokens in, 1,000 out), Neon climbs to 2.7 US cents (US$27,000 per million workflows, four to fourteen times the SMS bill), while DeepSeek V4 Flash stays at 0.05 of a cent (US$540), a 50-to-1 gap and roughly a tenth to a quarter of the carrier cost [11].
 
-This is Africa’s capability-cost scissors. Cheap off-the-shelf models fit local P&Ls, but out of the box they routinely fail on African languages, local rules, and strict channel limits. Frontier models handle harder reasoning, but break unit economics at population scale. **Test what you can already buy first**—benchmark performance falls five to ten times a year by one MIT estimate [13], so always check whether an affordable hosted model already passes. When none does, post-training breaks the scissors: you teach a compact open model your workflow so it clears your bar at a running cost your service can sustain.
+This is Africa’s capability-cost scissors. Cheap off-the-shelf models fit local P&Ls, but out of the box they routinely fail on African languages, local rules, and strict channel limits. Frontier models handle harder reasoning, but break unit economics at population scale. **Test what you can already buy first.** Benchmark performance falls five to ten times a year by one MIT estimate [13], so always check whether an affordable hosted model already passes. When none does, post-training breaks the scissors: you teach a compact open model your workflow so it clears your bar at a running cost your service can sustain.
 
-One published enterprise case illustrates the lever. Bridgewater Associates—one of the world’s largest hedge funds—wanted 80 percent accuracy on six daily investment filtering tasks. Its best prompted frontier models (across Gemini, Claude, and GPT) reached 78 percent; Alibaba’s open Qwen3-235B, taught on the firm’s labeled cases through practice and distillation, reached 85 percent at a reported running cost nearly 14 times lower [14]. That is one firm’s result, published alongside the company that ran the training—proof of what is possible, not a guarantee. Teaching carries its own upkeep—hosting, keeping tests current, retraining when rules change—so it pays back above real operating volume.
+One published enterprise case illustrates the lever. Bridgewater Associates, one of the world’s largest hedge funds, wanted 80 percent accuracy on six daily investment filtering tasks. Its best prompted frontier models (across Gemini, Claude, and GPT) reached 78 percent; Alibaba’s open Qwen3-235B, taught on the firm’s labeled cases through practice and distillation, reached 85 percent at a reported running cost nearly 14 times lower [14]. That is one firm’s result, published alongside the company that ran the training: proof of what is possible, not a guarantee. Teaching carries its own upkeep (hosting, keeping tests current, retraining when rules change), so it pays back above real operating volume.
 
-**Where owning the test unlocks scale: four African sectors**
+**Where owning the test makes scale work: four African sectors**
 
 Operational patterns across high-need, tight-margin sectors. The test determines both safety and whether the unit economics survive.
 
-- **Maternal and primary health** (*Checks written by: Midwives and nurses*). **Today:** Untuned compact models miss danger signs in local languages; multi-turn frontier API bills overwhelm clinic budgets once donor grants end. **Unlock:** A taught compact open model follows national protocols inside one 160-character Swahili or Hausa SMS at a fraction of carrier cost, with patient records kept locally.
-- **Smallholder farming** (*Checks written by: Extension officers*). **Today:** General models give textbook advice from other climates, ignore local subsidy calendars, and name chemicals not registered or sold locally. **Unlock:** Pairing this season’s agronomy binder with a taught compact model lets one extension service reach millions of farmers during planting and pest peaks.
-- **Micro-merchants and mobile money** (*Checks written by: Agents and dispute officers*). **Today:** When a small merchant’s transfer fee is pennies, multi-turn frontier fees erode margin—while untuned small models miss reversal rules or break USSD screens. **Unlock:** A compact model taught exact dispute steps, fraud warnings, and strict screen limits resolves everyday queries profitably without ever asking for a PIN.
-- **Public services and sovereignty** (*Checks written by: Case officers and regulators*). **Today:** Ministries face citizen-data residency laws, tight IT budgets, and sudden external access risk—as when one leading model was suspended globally for 19 days in June 2026. **Unlock:** An agency owns the public rulebook test, runs an adapted open model on local servers, and lets any local startup compete to pass the same transparent bar.
+- **Maternal and primary health** (*Checks written by: Midwives and nurses*). **Today:** Untuned compact models miss danger signs in local languages; multi-turn frontier API bills overwhelm clinic budgets once donor grants end. **With an owned test:** A taught compact open model follows national protocols inside one 160-character Swahili or Hausa SMS at a fraction of carrier cost, with patient records kept locally.
+- **Smallholder farming** (*Checks written by: Extension officers*). **Today:** General models give textbook advice from other climates, ignore local subsidy calendars, and name chemicals not registered or sold locally. **With an owned test:** Pairing this season’s agronomy binder with a taught compact model lets one extension service reach millions of farmers during planting and pest peaks.
+- **Micro-merchants and mobile money** (*Checks written by: Agents and dispute officers*). **Today:** When a small merchant’s transfer fee is pennies, multi-turn frontier fees erode margin, while untuned small models miss reversal rules or break USSD screens. **With an owned test:** A compact model taught exact dispute steps, fraud warnings, and strict screen limits resolves everyday queries profitably without ever asking for a PIN.
+- **Public services and sovereignty** (*Checks written by: Case officers and regulators*). **Today:** Ministries face citizen-data residency laws, tight IT budgets, and sudden external access risk, as when one leading model was suspended globally for 19 days in June 2026. **With an owned test:** An agency owns the public rulebook test, runs an adapted open model on local servers, and lets any local startup compete to pass the same transparent bar.
 
 *Illustrative operational scenarios showing how the capability-cost scissors plays out across African delivery channels. Your exact checks come from your own frontline cases.*
 
-We have won this way before. Kenya did not invent the mobile phone; it engineered a service for local rails and local price points, and Africa now accounts for two-thirds of the world’s mobile money value [15]. The same rule governs AI sovereignty: owning the definition of good, controlling data and knowledge, keeping the right to verify and switch, and running critical work locally [15]. Owning the test—and teaching open models where buying falls short—reaches all four without building a global factory, and insulates essential services against external disruptions such as the 19-day global suspension of one leading model under a US export directive in June 2026 [16].
+We have won this way before. Kenya did not invent the mobile phone; it engineered a service for local rails and local price points, and Africa now accounts for two-thirds of the world’s mobile money value [15]. The same rule governs AI sovereignty: owning the definition of good, controlling data and knowledge, keeping the right to verify and switch, and running critical work locally [15]. Owning the test, and teaching open models where buying falls short, reaches all four without building a global factory, and insulates essential services against external disruptions such as the 19-day global suspension of one leading model under a US export directive in June 2026 [16].
 
-## Start with the lightest tool that passes the test
+## Start with the lightest tool
 
-Practice is only one of eight ways to adapt a model, and most of the others are lighter. Suppliers will throw these names around in pitches, so here they are in plain words from lightest to heaviest. Climb a rung only when your exam proves the lighter tool failed.
+Practice is only one of eight ways to adapt a model, and most of the others are lighter. Suppliers use eight main terms in pitches, ordered here from lightest to heaviest. Climb a rung only when your exam proves the lighter tool failed.
 
 **Eight tools, lightest first**
 
@@ -219,11 +219,11 @@ Practice is only one of eight ways to adapt a model, and most of the others are 
 
 Lighter does not mean weaker. In one ICLR 2026 study, an automated method for rewriting instructions from failure logs (GEPA) beat a standard reinforcement learning method across six tasks by 6 percent on average, using up to 35 times fewer attempts [17].
 
-Where languages or local knowledge are missing from the base model, African teams already climb the heavier rungs. Sunbird AI in Kampala released Sunflower v2 in September 2026—an open model covering 67 African languages—by taking Qwen3.8-27B through three stages in turn: more reading in African languages, worked examples, and practice [4]. In West Africa, Awarri and Nigeria’s communications ministry adapted Llama 3 8B into N-ATLaS for Hausa, Igbo, Yoruba, and Nigerian English [3], and the AfriqueLLM project ran continued pre-training across 20 African languages on 26 billion tokens [18].
+Where languages or local knowledge are missing from the base model, African teams already climb the heavier rungs. Sunbird AI in Kampala released Sunflower v2 in September 2026, an open model covering 67 African languages, by taking Qwen3.8-27B through three stages in turn: more reading in African languages, worked examples, and practice [4]. In West Africa, Awarri and Nigeria’s communications ministry adapted Llama 3 8B into N-ATLaS for Hausa, Igbo, Yoruba, and Nigerian English [3], and the AfriqueLLM project ran continued pre-training across 20 African languages on 26 billion tokens [18].
 
 ## What teaching cannot buy you
 
-Post-training is powerful, not magic. Four hard limits apply everywhere.
+Post-training goes far, but four hard limits apply everywhere.
 
 **Practice sharpens more than it invents.** A NeurIPS 2025 study found that reinforcement learning with verifiable checks sharpened capabilities the base model already held on the tasks tested, rather than creating new ones from scratch [19]. If a base model barely reads a language, no amount of practice fixes it until you add language reading first or distill from a stronger teacher.
 
@@ -242,11 +242,11 @@ Critical clinical issues counted blind by two Nigerian physicians across 100 que
 
 **A base model arrives with habits you did not choose.** Every pre-trained model carries refusals, assumptions, and civic norms from where it was built. Teaching on top does not erase habits you never tested for. Put your own cultural, legal, and safety boundaries inside the exam.
 
-**What you teach, you maintain.** Regulations shift, tariffs update, and today’s base model will be superseded within a year. Adapters expire with their base model. The test is the durable asset that lets you verify—or reteach—the next generation in days.
+**What you teach, you maintain.** Regulations shift, tariffs update, and today’s base model will be superseded within a year. Adapters expire with their base model. The test is the durable asset that lets you verify, or reteach, the next generation in days.
 
 ## What to do on Monday
 
-Start small and concrete: pull 200 real cases from last month’s work—whether they live on WhatsApp, SMS, phone logs, or paper—and have the people who do that work best grade them. Then:
+Start small and concrete: pull 200 real cases from last month’s work (from WhatsApp, SMS, phone logs, or paper) and have the people who do that work best grade them. Then:
 
 1. **Split the cases.** Lock part of them away as the private exam. No model or supplier practices on those.
 2. **Write the checks with frontline staff.** Include channel limits (SMS characters, USSD menus, response time) and the maximum price per case your P&L can bear.
@@ -256,28 +256,28 @@ Start small and concrete: pull 200 real cases from last month’s work—whether
 
 > Our data, our test cases and our records belong to us, and we can use them with any model. Anything taught from them belongs to us as well.
 
-**If you run an enterprise:** require every supplier to pass your private exam—including unit P&L at real monthly volume—before a paid pilot begins. A polished demo is not a result.
+**If you run an enterprise:** require every supplier to pass your private exam, including unit P&L at real monthly volume, before a paid pilot begins. A polished demo is not a result.
 
-**If you lead an NGO or public service:** have the frontline practitioners who deliver the service—not headquarters or outside consultants—write the checks, starting with the replies that must never be sent. Then test whether the running bill still holds up once the grant ends.
+**If you lead an NGO or public service:** have the frontline practitioners who deliver the service, not headquarters or outside consultants, write the checks, starting with the replies that must never be sent. Then test whether the running bill still holds up once the grant ends.
 
 **If you fund or regulate:** fund shared sector tests and African language corpora before funding custom models. Ask bidders to publish exam results before contract award, and ask a local university to hold the exam out of public view.
 
 - **Ask a supplier:** What did the model practice on, what marked each attempt, and what was held back for the exam?
 - **Ask yourselves:** Who here can say what a right reply is, and have we written it down?
 
-In [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) I closed with two sentences: buyers who can tell what works will buy, and builders who know what test to pass will build. In late 2026 there is a third. **Whoever writes the test can now teach the model.** That puts the highest-value layer of AI—and the daily economics to run it at scale—within Africa’s reach. The people who know what good work looks like—the frontline practitioners who deliver it every day—are already here. Start with them.
+In [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) I closed with two sentences: buyers who can tell what works will buy, and builders who know what test to pass will build. In late 2026 there is a third. **Whoever writes the test can now teach the model.** That puts the highest-value layer of AI, and the daily economics to run it at scale, within Africa’s reach. The frontline practitioners who know what good work looks like are already here. Start with them.
 
 ## For engineering teams (glossary)
 
 - **Base model:** A model after initial reading (pre-training) and before job-specific teaching. Broad language ability, unfocused habits.
 - **Pre-training & post-training:** The two stages of making a model: reading vast text first, then teaching specific workflows through examples, rankings, and practice.
 - **Adapter (LoRA):** Low-Rank Adaptation: a small, swappable add-on trained on top of a frozen open base instead of retraining every weight.
-- **RLVR:** Reinforcement Learning with Verifiable Rewards: practice graded automatically by code or explicit rule checks rather than vague human vibes.
+- **RLVR:** Reinforcement Learning with Verifiable Rewards: practice graded automatically by code or explicit rule checks rather than informal human judgment.
 - **GRPO / GSPO / CISPO:** Modern critic-free reinforcement learning methods that compare groups of candidate replies stably across multi-step workflows.
 - **On-policy distillation:** Correcting a compact student model on its own live attempts using a stronger teacher model, cutting practice compute dramatically.
 - **GEPA:** Reflective prompt optimization that inspects failed attempts and rewrites instructions automatically without touching model weights.
 - **RAG (retrieval):** Looking up current documents, tariffs, or protocols at reply time instead of baking changing facts into model weights.
-- **Quantization:** Compressing model numbers (such as to 4-bit precision) to fit smaller servers or devices—always requiring re-testing on the exam.
+- **Quantization:** Compressing model numbers (such as to 4-bit precision) to fit smaller servers or devices, always requiring re-testing on the exam.
 - **Reward hacking & contamination:** Reward hacking is passing the literal check while failing the human user. Contamination is exam cases leaking into practice, inflating scores falsely.
 
 ## Sources
@@ -306,3 +306,5 @@ In [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottlen
 ---
 
 **About the author:** [Njenga Kariuki](https://njenga.ai/about/) leads AI transformation across Vodacom FinTech Group, including M-PESA Africa (serving 100M+ consumers and 5M+ merchants across eight markets), after twelve years building consumer, health, and enterprise AI products at Amazon/AWS. He holds a master’s degree from Stanford Graduate School of Business and published research on AI’s global economic impact with the Stanford Institute for Human-Centered AI (2025). [All 20 sources](https://njenga.ai/credits/#the-test-is-the-teacher).
+
+**Main essay:** [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) (7 min read): The strategic thesis behind this note, on why a shared, testable definition of good AI turns interest into demand across the five-layer stack.

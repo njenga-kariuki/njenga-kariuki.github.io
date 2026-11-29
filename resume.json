@@ -195,18 +195,18 @@
   ],
   "publications": [
     {
-      "name": "The Test Is the Teacher",
-      "publisher": "njenga.ai",
-      "releaseDate": "2026-11-29",
-      "url": "https://njenga.ai/writing/the-test-is-the-teacher/",
-      "summary": "AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns—and whether it can run at prices Africa can sustain. Standalone companion to Africa's Hidden AI Bottleneck."
-    },
-    {
       "name": "Africa's Hidden AI Bottleneck",
       "publisher": "njenga.ai · Zenodo (DOI: 10.5281/zenodo.24463675)",
       "releaseDate": "2026-11-22",
       "url": "https://njenga.ai/writing/africa-ai-bottleneck/",
       "summary": "Africa lacks a shared, testable definition of what good AI looks like under local conditions. That definition is what turns interest into demand, and demand is what makes every other AI investment pay back. Permanent DOI: https://doi.org/10.5281/zenodo.24463675."
+    },
+    {
+      "name": "The Test Is the Teacher",
+      "publisher": "njenga.ai",
+      "releaseDate": "2026-11-29",
+      "url": "https://njenga.ai/writing/the-test-is-the-teacher/",
+      "summary": "AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns, and whether it can run at prices Africa can sustain. Companion technical note to Africa's Hidden AI Bottleneck."
     },
     {
       "name": "Artificial Intelligence Index Report 2025, Chapter 4: Economy",
