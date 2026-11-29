@@ -3,14 +3,69 @@
    used sparingly for dangerous/failing verdicts and empirical regression). Zero foreign fonts or dark-box widgets.
    Every figure is complete in semantic HTML/SVG. Zero words lost with JS off. Zero text smaller than 12px. */
 
-/* ---------------------------------------------------------------- single-column Swiss masthead + Section 03 loop SVG */
-.es-hero.tt-hero-single { grid-template-columns: minmax(0, 780px); gap: 0; }
-.es-hero.tt-hero-single .es-h1 { max-width: 18ch; }
-.es-hero.tt-hero-single .es-standfirst { max-width: 44em; }
+/* ---------------------------------------------------------------- Dual-column masthead + interactive Distribution Shift & Pareto Jump */
+.es-hero.tt-hero { grid-template-columns: minmax(0, 1fr) minmax(0, min(46%, 520px)); }
 .tt-hero-meta { margin-top: clamp(14px, 1.5vw, 18px); max-width: 40em; font-size: 14px; line-height: 1.5; color: var(--gray); }
 .tt-hero-meta a, a.tt-a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .22em;
   transition: color var(--t1) linear, text-decoration-color var(--t1) linear; }
 .tt-hero-meta a:hover, a.tt-a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+
+.tt-hero-stage { position: relative; background: var(--paper); }
+.tt-hero-fig figcaption { flex-wrap: wrap; gap: 4px 12px; }
+
+.tt-canvas-plate { padding: 8px 0 6px; }
+.tt-pareto-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--paper); overflow: hidden; }
+
+.tt-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.tt-fallback-svg { width: 100%; height: 100%; display: block; }
+html:not(.js) .tt-canvas { display: none; }
+.is-live > .tt-fallback-svg { display: none; }
+
+/* Whisper-quiet Swiss simulation scrubber bar */
+.tt-ctrl { display: flex; align-items: center; gap: 9px; margin-top: 8px; padding: 6px 0 4px; border-bottom: 1px solid var(--rule); }
+.tt-ctrl[hidden] { display: none; }
+.tt-ctrl-inline { margin-top: 4px; padding: 8px 0 2px; border-top: 1px solid var(--rule); border-bottom: 0; }
+.tt-ctrl-btn { flex: none; width: 26px; height: 26px; border-radius: 6px; border: 1px solid var(--rule); background: var(--paper);
+  color: var(--ink-2); display: inline-grid; place-items: center; transition: background var(--t1) linear, color var(--t1) linear, border-color var(--t1) linear; }
+.tt-ctrl-btn:hover { background: var(--wash); color: var(--ink); border-color: var(--line); }
+.tt-ctrl-btn svg { width: 13px; height: 13px; display: block; }
+.tt-ctrl .tt-ic-play { display: none; }
+.tt-ctrl.is-paused .tt-ic-pause { display: none; }
+.tt-ctrl.is-paused .tt-ic-play { display: block; }
+.tt-ctrl-lbl { flex: none; font-size: 12px; color: var(--gray); }
+.tt-ctrl-state { flex: none; font-size: 12px; font-weight: 500; color: var(--c-ink); min-width: 78px; text-align: right; white-space: nowrap; }
+
+.tt-range { flex: 1 1 auto; min-width: 60px; margin: 0; padding: 8px 0; background: transparent; cursor: pointer;
+  -webkit-appearance: none; appearance: none; }
+.tt-range::-webkit-slider-runnable-track { height: 3px; border-radius: 99px; background: var(--rule); }
+.tt-range::-moz-range-track { height: 3px; border-radius: 99px; background: var(--rule); border: 0; }
+.tt-range::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 12px; height: 12px; margin-top: -4.5px;
+  border-radius: 50%; background: var(--c); border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--c);
+  transition: transform var(--t1) var(--out), background var(--t1) linear; }
+.tt-range::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--c);
+  border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--c); transition: transform var(--t1) var(--out), background var(--t1) linear; }
+.tt-range:hover::-webkit-slider-thumb { transform: scale(1.14); background: var(--c-ink); }
+.tt-range:hover::-moz-range-thumb { transform: scale(1.14); background: var(--c-ink); }
+.tt-range:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+@media (pointer: coarse) {
+  .tt-ctrl-btn { width: 34px; height: 34px; }
+  .tt-range { padding: 12px 0; }
+  .tt-range::-webkit-slider-thumb { width: 16px; height: 16px; margin-top: -6.5px; }
+  .tt-range::-moz-range-thumb { width: 16px; height: 16px; }
+}
+@media (max-width: 960px) {
+  .es-hero.tt-hero { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .tt-hero-stage { aspect-ratio: 4 / 3; }
+  .tt-pareto-stage { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 400px) {
+  .tt-pareto-stage { aspect-ratio: 6 / 5; }
+  .tt-ctrl { gap: 7px; }
+  .tt-ctrl-lbl { display: none; }
+  .tt-ctrl-state { min-width: 72px; }
+}
 
 .tt-loop-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
 .tt-loop-tag { font-family: var(--mono); font-size: 12px; line-height: 1.3; color: var(--c-ink); }
@@ -306,13 +361,15 @@ html:not(.js) .es-copy-btn { display: none; }
 @media print {
   .tt-bar, .tt-dot, .tt-slope-line, .tt-dot-svg, .tt-hm-span, .tt-hm-end { opacity: 1 !important; transform: none !important; transition: none !important; stroke-dashoffset: 0 !important; }
   .tt-loop-svg-wrap.in-view .tt-arc-flow { animation: none !important; }
+  .tt-canvas, .tt-ctrl { display: none !important; }
+  .tt-fallback-svg { display: block !important; }
   .tt-loop-svg .svg-gate { fill: #ffffff !important; stroke: #265363 !important; stroke-width: 2 !important; }
   .tt-loop-svg .svg-gate-txt { fill: #0b0b0a !important; }
   .tt-loop-svg .svg-gate-mut { fill: #1b3d4a !important; }
   .tt-v-ok { background: none !important; color: var(--c-ink) !important; border: 1.5px solid var(--c) !important; }
   .cite-drawer, .tt-src-l a.back, .tt-src-toggle { display: none !important; }
   .tt-src[hidden] { display: block !important; }
-  .tt-loop-fig, .tt-find, .tt-story > li, .tt-wave, .tt-uc, .tt-led tr, .tt-hm-row, .tt-src > li { break-inside: avoid; }
+  .tt-hero-fig, .tt-pareto-fig, .tt-loop-fig, .tt-find, .tt-story > li, .tt-wave, .tt-uc, .tt-led tr, .tt-hm-row, .tt-src > li { break-inside: avoid; }
   .tt-sources, .tt-find, .tt-gloss { max-width: none !important; }
   .tt-src-l a[href^="http"]::after { content: " (" attr(href) ")"; color: var(--gray); font-size: 12px; }
 }
