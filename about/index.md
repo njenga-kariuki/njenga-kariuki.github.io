@@ -1,7 +1,7 @@
 ---
 title: About Njenga Kariuki | Enterprise AI Executive (Africa & US)
 url: https://njenga.ai/about/
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 # Njenga Kariuki
@@ -94,6 +94,7 @@ If AI halves a two-day step in a 10-day process, the customer waits nine days in
 - 2025 · Published research · [Artificial Intelligence Index Report 2025, Chapter 4: Economy](https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf) · Research from the Stanford Institute for Human-Centered AI on AI’s global economic impact: investment, jobs, company use and robot installations.
 - 2026 · US 12,586,583 · Patent · [Power state control of a device performing detection of voice in audio data](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12586583) · A wearable that learns when its wearer’s voice tends to start, and times its low-power sleep to match.
 - 2026 · Essay · [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · Africa lacks a shared, testable definition of what good AI looks like under local conditions.
+- 2026 · Explainer · [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) · AI models now learn a job by practicing against a test that marks every attempt.
 
 ## Hands-on builds
 

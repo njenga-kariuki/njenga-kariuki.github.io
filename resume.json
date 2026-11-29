@@ -195,6 +195,13 @@
   ],
   "publications": [
     {
+      "name": "The Test Is the Teacher",
+      "publisher": "njenga.ai",
+      "releaseDate": "2026-11-29",
+      "url": "https://njenga.ai/writing/the-test-is-the-teacher/",
+      "summary": "AI models now learn a job by practicing against a test that marks every attempt. Whoever writes the test decides what the model learns—and whether it can run at prices Africa can sustain. Standalone companion to Africa's Hidden AI Bottleneck."
+    },
+    {
       "name": "Africa's Hidden AI Bottleneck",
       "publisher": "njenga.ai · Zenodo (DOI: 10.5281/zenodo.24463675)",
       "releaseDate": "2026-11-22",

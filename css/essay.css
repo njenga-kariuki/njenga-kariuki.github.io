@@ -516,7 +516,7 @@ button.cite:hover, button.cite[aria-expanded="true"] { background: var(--c); col
   .bar-fill, .wf-dot { transition: none !important; opacity: 1 !important; transform: none !important; }
 }
 @media print {
-  .es-toc-rail, .es-toc-mob, .sec-link, .es-copy-btn, .es-author-src, .es-audio, .au-dock, .ed-drawer-r { display: none !important; }
+  .es-toc-rail, .es-toc-mob, .sec-link, .es-copy-btn, .es-author-src, .es-audio, .au-dock, .ed-drawer-r, .es-companion { display: none !important; }
   .es-layout { display: block; }
   .es-prose > *, .es-act > *, .ed-fig, .ed-drawer { max-width: none !important; }
   .ed-fig, .ed-drawer { break-inside: avoid; }
@@ -586,3 +586,24 @@ button.cite:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; 
 .au-range { inset: -10px 0; height: calc(100% + 20px); }
 .es-author-src { position: relative; }
 .es-author-src::before { content: ""; position: absolute; inset: -10px -8px; }
+
+/* ---------- v4.7 · Companion explainer closing ledger row (mirrors chapter .next under one ink rule, no bottom rule) */
+.es-companion { margin-top: clamp(44px, 4.6vw, 60px); padding-top: clamp(20px, 2.4vw, 26px); border-top: 1px solid var(--ink); max-width: var(--es-measure); }
+.es-comp-link { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 28px; align-items: center; }
+.es-comp-k { font-size: var(--f13); font-weight: 500; color: var(--gray); line-height: 1.35; font-variant-numeric: lining-nums tabular-nums; }
+.es-comp-t { margin-top: 5px; font-size: clamp(20px, 1.1vw + 15px, 23px); font-weight: 500; letter-spacing: -0.015em; line-height: 1.24; color: var(--ink);
+  transition: color var(--t1) linear; }
+.es-comp-d { margin-top: 6px; font-size: var(--f15); line-height: 1.54; color: var(--ink-2); max-width: 44em; text-wrap: pretty; }
+.es-comp-go { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--ink-2); white-space: nowrap;
+  transition: color var(--t1) linear; }
+.es-comp-go .arr { width: 13px; height: 13px; flex: none; transition: transform var(--t2) var(--out); }
+@media (hover: hover) and (pointer: fine) {
+  .es-comp-link:hover .es-comp-t,
+  .es-comp-link:hover .es-comp-go { color: var(--c-ink); }
+  .es-comp-link:hover .es-comp-go .arr { transform: translateX(4px); }
+}
+.es-comp-link:focus-visible { outline-offset: 8px; border-radius: 6px; }
+@media (max-width: 680px) {
+  .es-comp-link { grid-template-columns: 1fr; gap: 10px; }
+  .es-comp-go { justify-self: start; }
+}

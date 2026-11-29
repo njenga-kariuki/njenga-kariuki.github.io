@@ -4,7 +4,7 @@ subtitle: "Africa lacks a shared, testable definition of what good AI looks like
 author: "Njenga Kariuki"
 author_role: "Managing Executive: AI, M-PESA Africa (Vodacom FinTech Group); former 12-year Amazon/AWS AI product executive; Stanford GSB MS & Stanford HAI published researcher"
 date: "2026-11-22"
-updated: "2026-11-23"
+updated: "2026-11-29"
 url: "https://njenga.ai/writing/africa-ai-bottleneck/"
 audio_url: "https://njenga.ai/audio/africa-ai-bottleneck.mp3"
 audio_duration: "09:40"
@@ -91,7 +91,7 @@ No single institution can build that alone. Telcos, banks, and payment networks 
 
 A definition of good also helps focus the decision on what to buy and what to build. Start with a question for any leadership team: if the model changed tomorrow, what would we keep? What we keep is what we know, written down: our data, the way we have redesigned the work, what we know about the people we serve, and above all, our definition of good. That is the part to build and own. An organization that owns its evaluations can test a new model the day it arrives, and move to it without starting again. So I would put one line into every AI contract: our data, our evaluation cases, and our records belong to us, and we can use them with any model.
 
-The same question applies to a country. AI sovereignty means owning the definition of good, controlling the data and knowledge, keeping the right to verify and switch models, and running critical work locally. A country can hold all four without owning the factory that trains the largest general model. The right to switch is practical security: in June 2026, access to a leading AI model was suspended worldwide for 19 days under a US export directive.[8] A country that can switch, or run a model locally, keeps working.
+The same question applies to a country. AI sovereignty means owning the definition of good, controlling the data and knowledge, keeping the right to verify and switch models, and running critical work locally. A country can hold all four without owning the factory that trains the largest general model. [A companion explainer shows how a model learns a job without that factory.](https://njenga.ai/writing/the-test-is-the-teacher/) The right to switch is practical security: in June 2026, access to a leading AI model was suspended worldwide for 19 days under a US export directive.[8] A country that can switch, or run a model locally, keeps working.
 
 My rule is two sentences. **If it gets cheaper without us, buy it, and stay free to switch. If it depends on our data and knowledge, build it, and own it.** The general model is what gets cheaper without us: by one estimate, a given level of AI capability costs five to ten times less every year.[9] Our markets change slowly: the phones people hold, the languages they speak, and what they can afford. What we build for them keeps its value.
 
@@ -152,7 +152,9 @@ Every week I learn from people who have been working in these markets far longer
 
 ---
 
-**About the author:** [Njenga Kariuki](https://njenga.ai/about/) leads AI transformation across Vodacom FinTech Group, including M-PESA Africa (serving 100M+ consumers and merchants across eight markets), after twelve years building consumer, health, and enterprise AI products at Amazon/AWS, from Alexa and Halo to Amazon Bio Discovery. He holds a master’s degree from Stanford Graduate School of Business and published research on AI’s global economic impact with the Stanford Institute for Human-Centered AI (2025). [All 22 sources](https://njenga.ai/credits/#africa-ai-bottleneck).
+**About the author:** [Njenga Kariuki](https://njenga.ai/about/) leads AI transformation across Vodacom FinTech Group, including M-PESA Africa (serving 100M+ consumers and 5M+ merchants across eight markets), after twelve years building consumer, health, and enterprise AI products at Amazon/AWS. He holds a master’s degree from Stanford Graduate School of Business and published research on AI’s global economic impact with the Stanford Institute for Human-Centered AI (2025). [All 12 sources](https://njenga.ai/credits/#africa-ai-bottleneck).
+
+**Companion explainer:** [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) (11 min read) — How modern post-training turned evaluations into teachers, and why owning the test unlocks models Africa can afford to run at scale.
 
 ## Sources (12)
 
