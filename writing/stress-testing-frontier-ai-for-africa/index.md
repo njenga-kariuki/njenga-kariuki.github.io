@@ -3,7 +3,7 @@ title: "Stress-Testing Frontier AI for Africa"
 subtitle: "Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%."
 author: "Njenga Kariuki"
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-11-30"
 url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/"
 audio_url: "https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3"
 audio_duration: "23:48"
@@ -43,13 +43,14 @@ topics:
 
 > Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
 
-**The findings in brief · 28 AI models tested across 10 languages and 4 channels**
-- **Weakest link — 1 of 28:** models cleared 80% across text, local languages, and phone calls. 23 fell below 50%.
-- **Language graded — 40 → 3:** tasks, of 45, that Muse Ember still passed once a reader panel graded its Amharic, Yoruba and Kinyarwanda.
-- **Text tasks — 98%:** passed by Gemini 4 Neon on automated text checks across chat, SMS and USSD (5 of 28 passed 90% before language grading).
-- **Phone calls — −34 to −57 pts:** drop in accuracy when strong models handled a phone call from a transcript instead of text.
-- **USSD — 12.7 seconds:** median wait per USSD screen for the best model (gateways typically drop at 10 to 15 seconds).
-- **Post-training — 47% → 70%:** text workflows passed by a 3.4B-active open model after targeted post-training (3-seed mean, US$9.38/run), beating an untuned 27B model (62%). Language did not move.
+![None of the 28 AI models tested passed all four tests under African working conditions](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/field-plate-28-models.png)
+
+**The 28-model field plate · Cumulative survival across four African tests (≥ 80% on tests 1–3; ≤ 10s/screen on USSD)**
+- **Test 1 — Text tasks (180 tasks: chat, SMS, USSD):** **9 of 28** models passed at ≥ 80% (5 passed ≥ 90% before language grading; best: Gemini 4 Neon at 98%).
+- **+ Test 2 — Local language (90 SMS notices in Amharic, Yoruba, and Kinyarwanda):** **4 of 28** still standing. Muse Ember passed 90% of text tasks at US$1.64/1k but fell to 23% on local language (40 → 3 on the 45-task language audit; one passing reply addressed a pregnant woman as “not pregnant”).
+- **+ Test 3 — Phone calls (35 noisy calls in Hausa and Swahili):** **1 of 28** still standing (Gemini 4 Neon: 98% text, 91% local language, 91% phone calls). 23 of 28 fell below 50% on at least one of tests 1–3; **0 of 12** open-weight models passed any of tests 1–3. Strong transcript-route models dropped 34–57 pts vs. text.
+- **+ Test 4 — USSD speed (≤ 10s median per screen):** **0 of 28** passed all four. Gemini 4 Neon took a median 12.7s/screen before any network delay (operators typically drop at 10–15s). **The right architecture is a router, not one model.**
+- **Post-training:** US$9.38 of on-policy RL lifted a 3.4B-active open model (Inkling-2-Mini) from 47% → 70% on text workflows (74% with optimized prompt), beating an untuned 27B model (62%), while local-language fluency did not move.
 
 ---
 
