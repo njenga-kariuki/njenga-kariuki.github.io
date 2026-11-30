@@ -301,11 +301,17 @@
   ],
   "projects": [
     {
-      "name": "Ask Heidi AI",
-      "description": "Source-attributed startup advisory assistant grounded in 688 entries of Heidi Roizen's published advice, published on Threshold Ventures' website.",
-      "url": "https://github.com/njenga-kariuki/AskHeidiAI",
-      "startDate": "2025-02",
-      "endDate": "2025-06"
+      "name": "AfriVal: Stress-Testing Frontier AI for Africa",
+      "description": "Open benchmark kit and evaluation harness testing 28 frontier and open-weight AI models across six African sectors, ten languages, and four channels, plus a low-cost RLVR post-training study. Companion essay, 20-page working paper (DOI 10.5281/zenodo.24658654), and Hugging Face dataset.",
+      "url": "https://github.com/afrival/afrival-study-2026",
+      "startDate": "2026-11"
+    },
+    {
+      "name": "AI Daily Digest",
+      "description": "Automated AI research aggregator across eight source categories with persistent memory and email briefing.",
+      "url": "https://github.com/njenga-kariuki/ai-daily-digest",
+      "startDate": "2026-02",
+      "endDate": "2026-05"
     },
     {
       "name": "ChatPRFAQ",
@@ -328,11 +334,11 @@
       "endDate": "2025-04"
     },
     {
-      "name": "AI Daily Digest",
-      "description": "Automated AI research aggregator across eight source categories with persistent memory and email briefing.",
-      "url": "https://github.com/njenga-kariuki/ai-daily-digest",
-      "startDate": "2026-02",
-      "endDate": "2026-05"
+      "name": "Ask Heidi AI",
+      "description": "Source-attributed startup advisory assistant grounded in 688 entries of Heidi Roizen's published advice, published on Threshold Ventures' website.",
+      "url": "https://github.com/njenga-kariuki/AskHeidiAI",
+      "startDate": "2025-02",
+      "endDate": "2025-06"
     }
   ]
 }

@@ -87,7 +87,18 @@ Ran
 Owned supply-chain strategy for a $700M+ a year Apple category across about 1,800 stores.
 Result
 In-stock rate up 24% and market share up 3%. Allocated the iPad mini launch to each store, November 2012.
-Patents and papers: six US patents, 2022 to 2026; three peer-reviewed studies in a Nature Portfolio journal, 2022 and 2023; published research from the Stanford Institute for Human-Centered AI, 2025.
+Patents and papers: six US patents, 2022 to 2026; three peer-reviewed studies in a Nature Portfolio journal, 2022 and 2023; published research from the Stanford Institute for Human-Centered AI, 2025; independent working paper on frontier AI in Africa, 2026.
+
+## Independent research
+
+Stress-Testing Frontier AI for Africa · November 2026 · 15 min read · 24 min audio
+1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
+- Essay: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
+- 20-page working paper (v1.1): https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/
+- Open kit: https://github.com/afrival/afrival-study-2026
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24658654
+- Part 1: Africa’s Hidden AI Bottleneck — https://njenga.ai/writing/africa-ai-bottleneck/
+- Companion note: The Test Is the Teacher — https://njenga.ai/writing/the-test-is-the-teacher/
 
 ## My approach
 
@@ -109,12 +120,6 @@ A model can beat its benchmarks while customers think the product does not work.
 Alexa Shopping · I listened to 1,000 requests a week and wrote how each was judged. Success rose from about 50% to 85%.
 All thirteen principles
 Hands-on builds
-
-## Writing
-
-Africa’s Hidden AI Bottleneck · November 2026 · 7 min read
-Africa lacks a shared, testable definition of what good AI looks like under local conditions.
-https://njenga.ai/writing/africa-ai-bottleneck/
 
 ---
 
@@ -199,29 +204,32 @@ If AI halves a two-day step in a 10-day process, the customer waits nine days in
 ## Patents and papers
 
 2022–2026
-- 2022 · Peer-reviewed study · [Smartphone camera based assessment of adiposity: a validation study](https://www.nature.com/articles/s41746-022-00628-3) · A clinical test of how closely Halo Body’s phone scan measured body fat.
-- 2022 · US 11,393,462 · Patent · [System to characterize vocal presentation](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11393462) · Tells a wearer how their voice sounded to others across a conversation, in a few descriptive words.
-- 2022 · US 11,430,467 · Patent · [Interaction emotion determination](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11430467) · Scores how the wearer sounded in each conversation and, over time, shows it for each person they talk with often.
-- 2022 · Peer-reviewed study · [Validation of Amazon Halo Movement: a smartphone camera-based assessment of movement health](https://www.nature.com/articles/s41746-022-00684-9) · A test of whether Halo Movement’s phone score for mobility, stability and posture matched clinical measures.
-- 2022 · US 11,462,218 · Patent · [Conserving battery while detecting for human voice](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11462218) · A wearable that puts its microphone to sleep between short checks for the wearer’s voice, to save battery.
-- 2023 · US 11,632,456 · Patent · [Call based emotion detection](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11632456) · During a phone call, the wearable samples the wearer’s voice more often, and the phone shows how the call sounded.
-- 2023 · Peer-reviewed study · [Development and validation of an accurate smartphone application for measuring waist-to-hip circumference ratio](https://doi.org/10.1038/s41746-023-00909-5) · A test of how closely the Halo app measured waist-to-hip ratio, a body-shape measure linked to disease risk.
-- 2023 · US 11,783,834 · Patent · [Conserving battery while detecting for human voice](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11783834) · A later patent built on the battery patent: how the device times its checks for voice.
-- 2024 · Essay · [3 Lessons for PMs Building B2C AI Products](https://medium.com/@njenga.kariuki/top-3-lessons-for-pms-building-b2c-ai-products-2f0d587d01d6) · An essay for product managers who build business-to-consumer AI products, drawn from Alexa shopping and Halo.
-- 2025 · Published research · [Artificial Intelligence Index Report 2025, Chapter 4: Economy](https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf) · Research from the Stanford Institute for Human-Centered AI on AI’s global economic impact: investment, jobs, company use and robot installations.
-- 2026 · US 12,586,583 · Patent · [Power state control of a device performing detection of voice in audio data](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12586583) · A wearable that learns when its wearer’s voice tends to start, and times its low-power sleep to match.
-- 2026 · Essay · [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · Africa lacks a shared, testable definition of what good AI looks like under local conditions.
+- 2026 · Working paper · [Stress-Testing Frontier AI for Africa: A Multi-Channel Study of 28 Models Across Languages, Voice, and Low-Cost Adaptation](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) · 20-page technical paper (v1.1) ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf)) and open replication kit ([GitHub](https://github.com/afrival/afrival-study-2026)).
+- 2026 · Essay · [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) · 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
 - 2026 · Technical note · [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/) · AI models now learn a job by practicing against a test that marks every attempt.
+- 2026 · Essay · Part 1 · [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · Africa lacks a shared, testable definition of what good AI looks like under local conditions.
+- 2026 · US 12,586,583 · Patent · [Power state control of a device performing detection of voice in audio data](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12586583) · A wearable that learns when its wearer’s voice tends to start, and times its low-power sleep to match.
+- 2025 · Published research · [Artificial Intelligence Index Report 2025, Chapter 4: Economy](https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf) · Research from the Stanford Institute for Human-Centered AI on AI’s global economic impact: investment, jobs, company use and robot installations.
+- 2024 · Essay · [3 Lessons for PMs Building B2C AI Products](https://medium.com/@njenga.kariuki/top-3-lessons-for-pms-building-b2c-ai-products-2f0d587d01d6) · An essay for product managers who build business-to-consumer AI products, drawn from Alexa shopping and Halo.
+- 2023 · US 11,783,834 · Patent · [Conserving battery while detecting for human voice](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11783834) · A later patent built on the battery patent: how the device times its checks for voice.
+- 2023 · Peer-reviewed study · [Development and validation of an accurate smartphone application for measuring waist-to-hip circumference ratio](https://doi.org/10.1038/s41746-023-00909-5) · A test of how closely the Halo app measured waist-to-hip ratio, a body-shape measure linked to disease risk.
+- 2023 · US 11,632,456 · Patent · [Call based emotion detection](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11632456) · During a phone call, the wearable samples the wearer’s voice more often, and the phone shows how the call sounded.
+- 2022 · US 11,462,218 · Patent · [Conserving battery while detecting for human voice](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11462218) · A wearable that puts its microphone to sleep between short checks for the wearer’s voice, to save battery.
+- 2022 · Peer-reviewed study · [Validation of Amazon Halo Movement: a smartphone camera-based assessment of movement health](https://www.nature.com/articles/s41746-022-00684-9) · A test of whether Halo Movement’s phone score for mobility, stability and posture matched clinical measures.
+- 2022 · US 11,430,467 · Patent · [Interaction emotion determination](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11430467) · Scores how the wearer sounded in each conversation and, over time, shows it for each person they talk with often.
+- 2022 · US 11,393,462 · Patent · [System to characterize vocal presentation](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11393462) · Tells a wearer how their voice sounded to others across a conversation, in a few descriptive words.
+- 2022 · Peer-reviewed study · [Smartphone camera based assessment of adiposity: a validation study](https://www.nature.com/articles/s41746-022-00628-3) · A clinical test of how closely Halo Body’s phone scan measured body fat.
 
 ## Hands-on builds
 
 [GitHub](https://github.com/njenga-kariuki)
 I build AI applications myself, because a leader learns what the technology can do by using it every day, and a working prototype shows a team what AI does with its own work.
-- 2025 · February–June 2025 · [Ask Heidi](https://github.com/njenga-kariuki/AskHeidiAI) · Built for my mentor Heidi Roizen and published by her venture firm on its site: founders seeking its funding could ask a question and get an answer from 688 entries of her published advice, each linked to its source. · [Watch the walkthrough · 3 min](https://www.loom.com/share/24b23383e9f34d6ab663bd1a069a6fd0)
-- 2025 · March–April 2025 · [Math Reasoning Annotation Tool](https://github.com/njenga-kariuki/math-annotation-tool-demo) · A reviewer marks the first wrong step in an AI-written math solution, names the error and guides each revision.
-- 2025 · April–June 2025 · [Video-to-Workflow Capture](https://github.com/njenga-kariuki/Automate-Any-Workflow-POC) · A proof of concept that turns a narrated screen recording into an editable diagram of the workflow. · [Watch the walkthrough · 5 min](https://www.loom.com/share/d8724535ef7c4da589168639d906facf)
-- 2025 · May–June 2025; rebuilt September 2026 · [ChatPRFAQ](https://github.com/njenga-kariuki/ChatPRFAQ) · Turns a short product idea into a researched press release and frequently asked questions, the document Amazon writes before building. · [Watch the walkthrough · 5 min](https://www.loom.com/share/7fa90080455846d2a626f6a45d65a4f2)
+- 2026 · November 2026 · [AfriVal: Stress-Testing Frontier AI for Africa](https://github.com/afrival/afrival-study-2026) · An open benchmark kit and evaluation harness that tested 28 AI models across six African sectors, ten languages, and four channels, plus a low-cost post-training study. [Essay](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) · [20-page paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) · [Hugging Face](https://huggingface.co/datasets/AfriVal/afrival-study-2026) · [afrival.ai](https://afrival.ai).
 - 2026 · February–May 2026 · [AI Daily Digest](https://github.com/njenga-kariuki/ai-daily-digest) · Collects the day’s AI reading from eight kinds of source, writes a briefing linked to earlier coverage, and emails it.
+- 2025 · May–June 2025; rebuilt September 2026 · [ChatPRFAQ](https://github.com/njenga-kariuki/ChatPRFAQ) · Turns a short product idea into a researched press release and frequently asked questions, the document Amazon writes before building. · [Watch the walkthrough · 5 min](https://www.loom.com/share/7fa90080455846d2a626f6a45d65a4f2)
+- 2025 · April–June 2025 · [Video-to-Workflow Capture](https://github.com/njenga-kariuki/Automate-Any-Workflow-POC) · A proof of concept that turns a narrated screen recording into an editable diagram of the workflow. · [Watch the walkthrough · 5 min](https://www.loom.com/share/d8724535ef7c4da589168639d906facf)
+- 2025 · March–April 2025 · [Math Reasoning Annotation Tool](https://github.com/njenga-kariuki/math-annotation-tool-demo) · A reviewer marks the first wrong step in an AI-written math solution, names the error and guides each revision.
+- 2025 · February–June 2025 · [Ask Heidi](https://github.com/njenga-kariuki/AskHeidiAI) · Built for my mentor Heidi Roizen and published by her venture firm on its site: founders seeking its funding could ask a question and get an answer from 688 entries of her published advice, each linked to its source. · [Watch the walkthrough · 3 min](https://www.loom.com/share/24b23383e9f34d6ab663bd1a069a6fd0)
 
 ## Education
 

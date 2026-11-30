@@ -1,7 +1,7 @@
 ---
 title: Njenga Kariuki | AI Executive: M-PESA Africa & Former AWS
 url: https://njenga.ai/
-updated: 2026-11-25
+updated: 2026-11-30
 ---
 
 # Leading AI transformation at M-PESA, after 12 years building AI products at Amazon/AWS.
@@ -84,7 +84,18 @@ Ran
 Owned supply-chain strategy for a $700M+ a year Apple category across about 1,800 stores.
 Result
 In-stock rate up 24% and market share up 3%. Allocated the iPad mini launch to each store, November 2012.
-Patents and papers: six US patents, 2022 to 2026; three peer-reviewed studies in a Nature Portfolio journal, 2022 and 2023; published research from the Stanford Institute for Human-Centered AI, 2025.
+Patents and papers: six US patents, 2022 to 2026; three peer-reviewed studies in a Nature Portfolio journal, 2022 and 2023; published research from the Stanford Institute for Human-Centered AI, 2025; independent working paper on frontier AI in Africa, 2026.
+
+## Independent research
+
+Stress-Testing Frontier AI for Africa · November 2026 · 15 min read · 24 min audio
+1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
+- Essay: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
+- 20-page working paper (v1.1): https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/
+- Open kit: https://github.com/afrival/afrival-study-2026
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24658654
+- Part 1: Africa’s Hidden AI Bottleneck — https://njenga.ai/writing/africa-ai-bottleneck/
+- Companion note: The Test Is the Teacher — https://njenga.ai/writing/the-test-is-the-teacher/
 
 ## My approach
 
@@ -106,13 +117,3 @@ A model can beat its benchmarks while customers think the product does not work.
 Alexa Shopping · I listened to 1,000 requests a week and wrote how each was judged. Success rose from about 50% to 85%.
 All thirteen principles
 Hands-on builds
-
-## Writing
-
-Stress-Testing Frontier AI for Africa · November 2026 · Part 2 · 15 min read
-1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
-https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
-
-Africa’s Hidden AI Bottleneck · November 2026 · 7 min read
-Africa lacks a shared, testable definition of what good AI looks like under local conditions.
-https://njenga.ai/writing/africa-ai-bottleneck/

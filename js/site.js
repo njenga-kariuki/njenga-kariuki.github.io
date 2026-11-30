@@ -194,17 +194,23 @@
       const tlp = $('#tlp'); if (tlp) tlp.classList.remove('active');
       $$('#tlpl li').forEach(li => li.classList.remove('lit'));
     }
-    // v3.0: individual patent/paper mark inspection inside #rdRow
+    // v3.0 + v4.23: individual patent/paper mark inspection inside #rdRow
     function readTick(tk) {
       const ttl = tk.getAttribute('title') || '';
       const isPaper = tk.classList.contains('paper');
+      const isIndep = tk.dataset.independent === '1';
       const yr = tk.dataset.yr || '';
       const parts = ttl.split(': ');
       const headT = parts[0] || ttl;
       const descT = parts.slice(1).join(': ');
-      rdRow.style.setProperty('--c2', isPaper ? '#2b3f9e' : '#0b0b0a');
-      rdRow.innerHTML = `<div class="rd-l"><span class="y">${escH(yr || '2022–2026')}</span><a class="nm" href="about/#patents-and-papers"><span>${escH(headT)}</span>${ARR}</a><span class="ti">${isPaper ? 'Published study / research' : 'US Patent · Halo Tone'}</span></div>
-        <div class="rd-r"><div><span class="lbl">${isPaper ? 'Publication' : 'Subject'}</span><p>${escH(descT || headT)}</p></div><div class="res"><span class="lbl">Full record</span><p>Open Patents and papers on About for direct USPTO and journal links.</p></div></div>`;
+      const href = tk.dataset.href || 'about/#patents-and-papers';
+      rdRow.style.setProperty('--c2', isIndep ? '#265363' : (isPaper ? '#2b3f9e' : '#0b0b0a'));
+      const subLbl = isIndep ? 'Independent empirical study' : (isPaper ? 'Published study / research' : 'US Patent · Halo Tone');
+      const recCopy = isIndep
+        ? 'Open the 20-page working paper, open replication kit, and Zenodo DOI.'
+        : 'Open Patents and papers on About for direct USPTO and journal links.';
+      rdRow.innerHTML = `<div class="rd-l"><span class="y">${escH(yr || '2022–2026')}</span><a class="nm" href="${escH(href)}"><span>${escH(headT)}</span>${ARR}</a><span class="ti">${subLbl}</span></div>
+        <div class="rd-r"><div><span class="lbl">${isPaper ? 'Publication' : 'Subject'}</span><p>${escH(descT || headT)}</p></div><div class="res"><span class="lbl">Full record</span><p>${recCopy}</p></div></div>`;
     }
     const ticksAll = $$('.tl-tick', tlb);
     ticksAll.forEach(tk => {
@@ -213,11 +219,12 @@
         const pct = parseFloat(stk.style.left) || 70;
         tk.dataset.yr = String(Math.round(T0 + (pct / 100) * (T1 - T0) - 0.5));
       }
+      const tickHref = tk.dataset.href || 'about/#patents-and-papers';
       tk.setAttribute('tabindex', '0');
       tk.setAttribute('role', 'link');
       tk.setAttribute('aria-label', tk.getAttribute('title') || 'Patent or paper');
-      tk.addEventListener('click', e => { e.stopPropagation(); location.href = 'about/#patents-and-papers'; });
-      tk.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); location.href = 'about/#patents-and-papers'; } });
+      tk.addEventListener('click', e => { e.stopPropagation(); location.href = tickHref; });
+      tk.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); location.href = tickHref; } });
     });
     if (FINE) {
       // v3.0: zero dead zones — hovering anywhere across a role's full row activates that role immediately;
@@ -238,7 +245,11 @@
         const hitTick = e.target.closest('.tl-tick');
         if (hitTick) {
           clearTimeout(backT); active = null; tl.classList.add('active', 'recon');
-          rows.forEach(r => r.classList.toggle('on', r.dataset.id === (hitTick.classList.contains('paper') ? 'm10' : 'm06') || r.dataset.id === 'm13'));
+          if (hitTick.dataset.independent === '1') {
+            rows.forEach(r => r.classList.remove('on'));
+          } else {
+            rows.forEach(r => r.classList.toggle('on', r.dataset.id === (hitTick.classList.contains('paper') ? 'm10' : 'm06') || r.dataset.id === 'm13'));
+          }
           ticksAll.forEach(t => t.classList.toggle('on', t === hitTick));
           readTick(hitTick);
           return;
@@ -388,8 +399,8 @@
     if (isHome) {
       if (byline) hd.classList.toggle('named', byline.getBoundingClientRect().bottom < head());
       let cur = null;
-      ['work', 'career', 'lead', 'writing'].forEach(id => { const s = D.getElementById(id); if (s && s.getBoundingClientRect().top < innerHeight * 0.4) cur = id; });
-      if (scrollY + innerHeight >= H.scrollHeight - 24 && D.getElementById('writing')) cur = 'writing';
+      ['work', 'career', 'writing', 'lead'].forEach(id => { const s = D.getElementById(id); if (s && s.getBoundingClientRect().top < innerHeight * 0.4) cur = id; });
+      if (scrollY + innerHeight >= H.scrollHeight - 24 && D.getElementById('lead')) cur = 'lead';
       // at the top of the page the reader is on the first screen, not yet in a section: the running line waits (v2.6)
       if (scrollY < 40) cur = null;
       navs.forEach(a => a.classList.toggle('on', a.dataset.nav === cur));

@@ -3224,9 +3224,8 @@ main { padding-bottom: clamp(40px, 4.5vw, 64px); }
   #plates > .pl .pl-p { font-size: 13px; }
 }
 
-/* Pillar B: Keep mobile header as Work · Career · About (Writing on tablet/desktop) + persistent About home anchor */
+/* Pillar B: Keep mobile header as Work · Career · Writing · About + persistent About home anchor (v4.23) */
 @media (max-width: 599px) {
-  .hd-nav a[data-nav="writing"] { display: none; }
   .hd-nav { gap: 22px; }
   .hd-nav a::before { inset: -6px -11px; }
   .p-about .hd-name { opacity: 1; transform: none; pointer-events: auto; }
@@ -3304,27 +3303,151 @@ main { padding-bottom: clamp(40px, 4.5vw, 64px); }
 @media (max-width: 599px) { .lead.beats .nwp { white-space: nowrap; } }
 @media (min-width: 400px) { .lead.beats .nwb { white-space: nowrap; } }
 
-/* ---------------------------------------------------------------- v4.6 (D-082)
-   On phones the portrait leaves its own row above the headline and sits in the header beside the full name, cropped to
-   the head and as large as the face was in the row: 30 px from 400 px, 28 from 380, 26 from 360. Under 360 px there is
-   no room for it and the full name stays. The links' gap narrows with the width so the space before "Work" is always at
-   least 2.5 times the space between the links (checked at every width from 320 to 440 px); a link's tap area reaches half
-   the gap, so neighbours never overlap. The Work tiles' hover arrow is not drawn on touch screens, where it only showed as
-   a tap left behind, and its 19 px go back to the name, so "Amazon Bio Discovery" sits on one line from 371 px. */
+/* ---------------------------------------------------------------- v4.6 (D-082) + v4.23 (4-link mobile header & Independent research)
+   On phones the portrait leaves its own row above the headline and sits in the header beside the full name: 28 px from
+   400 px, 24 px from 380 px. Under 380 px there is no room beside four links (Work · Career · Writing · About), so the
+   full name stays and the gap narrows smoothly so both left/right 16 px gutters stay symmetric and the space before
+   "Work" remains >= 2x the link gap at every width from 320 to 440 px, with zero tap-target overlap. */
 .hd-av { display: none; }
 @media (max-width: 599px) {
   .hero-pic { display: none; }
-  .hd-av { display: inline-block; flex: none; width: 30px; height: 30px; margin-right: 10px; border-radius: 50%; overflow: hidden; }
+  .hd-in { gap: 10px; }
+  .hd-av { display: inline-block; flex: none; width: 28px; height: 28px; margin-right: 9px; border-radius: 50%; overflow: hidden; }
   .hd-av img { display: block; width: 100%; height: 100%; }
-  .hd-nav { --hg: clamp(12px, calc((100vw - 326px) / 4.6), 22px); gap: var(--hg); }
+  .hd-name { font-size: 14.5px; }
+  .hd-nav { --hg: clamp(11px, calc((100vw - 360px) / 5.5), 16px); gap: var(--hg); }
+  .hd-nav a { font-size: 14px; }
   .hd-nav a::before { inset: -6px calc(var(--hg) / -2); }
 }
-@media (max-width: 399px) { .hd-av { width: 28px; height: 28px; margin-right: 9px; } }
-@media (max-width: 379px) {
-  .hd-av { width: 26px; height: 26px; margin-right: 7px; }
-  .hd-nav { --hg: 11px; }
-  .hd-nav a { font-size: 15px; }
+@media (max-width: 399px) {
+  .hd-av { width: 24px; height: 24px; margin-right: 6px; }
+  .hd-name { font-size: 14px; }
+  .hd-nav { --hg: 9.5px; }
+  .hd-nav a { font-size: 13.5px; }
 }
-@media (max-width: 359px) { .hd-av { display: none; } }
-@media (max-width: 339px) { .hd-nav { --hg: 10px; } .hd-name { font-size: 15px; } }
+@media (max-width: 379px) {
+  .hd-av { display: none; }
+  .hd-name { font-size: 14px; }
+  .hd-nav { --hg: clamp(9px, calc((100vw - 306px) / 5.8), 13px); }
+  .hd-nav a { font-size: 13.5px; }
+}
+@media (max-width: 345px) {
+  .hd-name { font-size: 13.5px; }
+  .hd-nav { --hg: 8px; }
+  .hd-nav a { font-size: 12.5px; }
+}
+@media (max-width: 325px) {
+  .hd-name { font-size: 13px; }
+  .hd-nav { --hg: 7px; }
+  .hd-nav a { font-size: 12.2px; }
+}
 @media (hover: none) { .pl-n .arr { display: none; } }
+
+/* ---------------------------------------------------------------- v4.23: Independent research spread + Field Plate miniature */
+.sec-more { white-space: nowrap; flex: none; }
+.fp-mini-link { display: block; border-radius: var(--r); }
+.fp-mini-link:focus-visible { outline-offset: 6px; border-radius: var(--r); }
+.fp-mini-frame {
+  position: relative;
+  border-radius: var(--r);
+  background: var(--wash);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  display: block;
+  transition: border-color var(--t2) linear;
+}
+.fp-mini-frame svg { width: 100%; height: auto; display: block; transition: transform var(--t4) var(--out); }
+@media (hover: hover) and (pointer: fine) {
+  .fp-mini-link:hover .fp-mini-frame { border-color: var(--line); }
+  .fp-mini-link:hover .fp-mini-frame svg { transform: scale(1.012); }
+}
+.ir-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: clamp(24px, 3.8vw, 56px);
+  align-items: center;
+}
+.ir-copy { min-width: 0; }
+.ir-date {
+  font-family: var(--mono);
+  font-size: var(--f13);
+  color: var(--gray);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.ir-t {
+  margin-top: 8px;
+  font-size: clamp(24px, 1.8vw + 14px, 32px);
+  line-height: 1.14;
+  letter-spacing: -0.022em;
+  font-weight: 500;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.ir-t a { display: inline; position: relative; transition: color var(--t1) linear; }
+@media (hover: hover) and (pointer: fine) {
+  .ir-t a:hover { color: #1b3d4a; }
+  .ir-t a:hover .arr { transform: translateX(4px); }
+}
+.ir-t .arr { display: inline-block; width: 16px; height: 16px; vertical-align: -0.08em; margin-left: 8px; transition: transform var(--t2) var(--out); }
+.ir-d {
+  margin-top: 12px;
+  font-size: var(--f17);
+  line-height: 1.54;
+  color: var(--ink-2);
+  max-width: 34em;
+  text-wrap: pretty;
+}
+.ir-proof {
+  margin-top: 14px;
+  font-size: var(--f13);
+  line-height: 1.56;
+  color: var(--gray);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.ir-proof a {
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: .22em;
+  transition: color var(--t1) linear, text-decoration-color var(--t1) linear;
+}
+@media (hover: hover) and (pointer: fine) {
+  .ir-proof a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+}
+.ir-part1 {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-size: var(--f13);
+  color: var(--gray);
+  line-height: 1.56;
+}
+.ir-part1 a {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: .22em;
+  transition: color var(--t1) linear, text-decoration-color var(--t1) linear;
+}
+@media (hover: hover) and (pointer: fine) {
+  .ir-part1 a:hover { color: #1b3d4a; text-decoration-color: #1b3d4a; }
+}
+.rcl.builds .bd-m.bd-fp { background: var(--wash); border: 1px solid var(--rule); box-shadow: none; }
+.rcl.builds .bd-m.bd-fp a { display: block; }
+.rcl.builds .bd-m.bd-fp svg { display: block; width: 100%; height: auto; transition: transform var(--t4) var(--out); }
+@media (hover: hover) and (pointer: fine) {
+  .rcl.builds .bd-m.bd-fp:hover { border-color: var(--line); }
+  .rcl.builds .bd-m.bd-fp:hover svg { transform: scale(1.012); }
+}
+@media (max-width: 899px) {
+  .ir-spread { grid-template-columns: 1fr; gap: 18px; }
+  .ir-t { font-size: 24px; }
+  .ir-d { font-size: 15.5px; line-height: 1.5; }
+}
+@media (max-width: 599px) {
+  .ir-t a::before { content: ""; position: absolute; inset: -8px -4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fp-mini-frame svg, .rcl.builds .bd-m.bd-fp svg { transition: none; }
+}
