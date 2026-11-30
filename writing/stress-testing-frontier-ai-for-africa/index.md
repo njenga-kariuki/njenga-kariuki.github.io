@@ -1,6 +1,6 @@
 ---
 title: "Stress-Testing Frontier AI for Africa"
-subtitle: "Five of 28 frontier and open AI models passed 90% of African text tasks. Only one held up once local language was graded and the customer phoned in."
+subtitle: "Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%."
 author: "Njenga Kariuki"
 date: "2026-11-29"
 updated: "2026-11-29"
@@ -41,15 +41,15 @@ topics:
 
 *Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
 
-> I tested 28 AI models on everyday work from six sectors that drive African economies, in ten languages, over chat, SMS, USSD and phone calls. Five passed at least 90% of the text-based service tasks (chat, SMS and USSD). Only one held up once the language was graded and the customer phoned in. This is what US$1,500 of testing and training shows, and what a benchmark people can trust would take.
+> Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
 
 **The findings in brief · 28 AI models tested across 10 languages and 4 channels**
-- **Text tasks — 98%:** passed by Gemini 4 Neon across 180 chat, SMS and USSD scenarios (5 of 28 passed at least 90%).
+- **Weakest link — 1 of 28:** models cleared 80% across text, local languages, and phone calls. 23 fell below 50%.
 - **Language graded — 40 → 3:** tasks, of 45, that Muse Ember still passed once a reader panel graded its Amharic, Yoruba and Kinyarwanda.
-- **Weakest link — 1 of 28:** models passed at least 80% on all three: text tasks, outbound notices and phone calls.
+- **Text tasks — 98%:** passed by Gemini 4 Neon on automated text checks across chat, SMS and USSD (5 of 28 passed 90% before language grading).
 - **Phone calls — −34 to −57 pts:** drop in accuracy when strong models handled a phone call from a transcript instead of text.
 - **USSD — 12.7 seconds:** median wait per USSD screen for the best model (gateways typically drop at 10 to 15 seconds).
-- **Training — 47% → 70%:** text tasks passed by a small open model before and after one US$9.38 training run (language did not improve).
+- **Post-training — 47% → 70%:** text workflows passed by a 3.4B-active open model after targeted post-training (3-seed mean, US$9.38/run), beating an untuned 27B model (62%). Language did not move.
 
 ---
 
