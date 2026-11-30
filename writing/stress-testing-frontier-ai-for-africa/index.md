@@ -1,6 +1,6 @@
 ---
 title: "Stress-Testing Frontier AI for Africa"
-subtitle: "Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%."
+subtitle: "1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%."
 author: "Njenga Kariuki"
 date: "2026-11-29"
 updated: "2026-11-30"
@@ -9,11 +9,11 @@ audio_url: "https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3"
 audio_duration: "23:48"
 part_1: "https://njenga.ai/writing/africa-ai-bottleneck/"
 working_paper_url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/"
+working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
 doi: "10.5281/zenodo.24658654"
 doi_url: "https://doi.org/10.5281/zenodo.24658654"
-huggingface_dataset: "https://huggingface.co/datasets/AfriVal/afrival-study-2026"
-working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
 replication_kit: "https://github.com/afrival/afrival-study-2026"
+huggingface_dataset: "https://huggingface.co/datasets/AfriVal/afrival-study-2026"
 reading_time: "15 min"
 word_count: 3449
 topics:
@@ -41,15 +41,15 @@ topics:
 
 *Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
 
-> Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
+> 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
 
-![None of the 28 AI models tested passed all four tests under African working conditions](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/field-plate-28-models.png)
+![1 of 28 AI models passed all three tests under African working conditions. The one that passed text, local language, and phone calls was too slow for USSD.](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/field-plate-28-models.png)
 
-**The 28-model field plate · Cumulative survival across four African tests (≥ 80% on tests 1–3; ≤ 10s/screen on USSD)**
+**The 28-model field plate · Cumulative survival across three African tests and USSD speed (≥ 80% on tests 1–3; ≤ 10s/screen on USSD)**
 - **Test 1 — Text tasks (180 tasks: chat, SMS, USSD):** **9 of 28** models passed at ≥ 80% (5 passed ≥ 90% before language grading; best: Gemini 4 Neon at 98%).
 - **+ Test 2 — Local language (90 SMS notices in Amharic, Yoruba, and Kinyarwanda):** **4 of 28** still standing. Muse Ember passed 90% of text tasks at US$1.64/1k but fell to 23% on local language (40 → 3 on the 45-task language audit; one passing reply addressed a pregnant woman as “not pregnant”).
-- **+ Test 3 — Phone calls (35 noisy calls in Hausa and Swahili):** **1 of 28** still standing (Gemini 4 Neon: 98% text, 91% local language, 91% phone calls). 23 of 28 fell below 50% on at least one of tests 1–3; **0 of 12** open-weight models passed any of tests 1–3. Strong transcript-route models dropped 34–57 pts vs. text.
-- **+ Test 4 — USSD speed (≤ 10s median per screen):** **0 of 28** passed all four. Gemini 4 Neon took a median 12.7s/screen before any network delay (operators typically drop at 10–15s). **The right architecture is a router, not one model.**
+- **+ Test 3 — Phone calls (35 noisy calls in Hausa and Swahili):** **1 of 28** passed all 3 (Gemini 4 Neon: 98% text, 91% local language, 91% phone calls). 23 of 28 fell below 50% on at least one of tests 1–3; **0 of 12** open-weight models passed any of tests 1–3. Strong transcript-route models dropped 34–57 pts vs. text.
+- **+ USSD speed (≤ 10s median per screen):** **0 of 28** also stayed within 10s on USSD. Gemini 4 Neon took a median 12.7s/screen before any network delay (operators typically drop at 10–15s). **The right architecture is a router, not one model.**
 - **Post-training:** US$9.38 of on-policy RL lifted a 3.4B-active open model (Inkling-2-Mini) from 47% → 70% on text workflows (74% with optimized prompt), beating an untuned 27B model (62%), while local-language fluency did not move.
 
 ---
@@ -117,7 +117,7 @@ I did not average them. An average invents weights and hides the failure that ma
 | **Outbound notices** | 90 notices | One-way SMS alerts in Amharic, Yoruba and Kinyarwanda, graded on clear local-language reading (e.g., a clinic or loan reminder). |
 | **Phone calls** | 35 tasks | The same multi-turn workflows when the customer calls in over a noisy line in Hausa or Swahili instead of writing. |
 
-*[Figure 2: Only 1 of 28 models (Gemini 4 Neon, weakest 91%) cleared 80% on all three measures; 4 landed between 51% and 73%; 23 fell below 50% on at least one.]*
+*[Figure 2: 1 of 28 models (Gemini 4 Neon, weakest 91%) cleared 80% on all three measures; 4 landed between 51% and 73%; 23 fell below 50% on at least one.]*
 
 Only one of the 28 models passed at least 80% on all three: Gemini 4 Neon, whose weakest result was 91%. Twenty-three fell below 50% on at least one, among them Claude Opus 5.5 (40%), GPT-6.2 Astra (37%), Muse Wonder (34%) and Muse Ember (23%). The best open-weight model reached 37%.
 

@@ -110,7 +110,7 @@ Hands-on builds
 ## Writing
 
 Stress-Testing Frontier AI for Africa · November 2026 · Part 2 · 15 min read
-Only 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
+1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
 https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
 
 Africa’s Hidden AI Bottleneck · November 2026 · 7 min read
