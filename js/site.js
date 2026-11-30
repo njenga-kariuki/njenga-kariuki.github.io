@@ -207,7 +207,7 @@
       rdRow.style.setProperty('--c2', isIndep ? '#265363' : (isPaper ? '#2b3f9e' : '#0b0b0a'));
       const subLbl = isIndep ? 'Independent empirical study' : (isPaper ? 'Published study / research' : 'US Patent · Halo Tone');
       const recCopy = isIndep
-        ? 'Open the 20-page working paper, open replication kit, and Zenodo DOI.'
+        ? 'Open the working paper, open replication kit, and Zenodo DOI.'
         : 'Open Patents and papers on About for direct USPTO and journal links.';
       rdRow.innerHTML = `<div class="rd-l"><span class="y">${escH(yr || '2022–2026')}</span><a class="nm" href="${escH(href)}"><span>${escH(headT)}</span>${ARR}</a><span class="ti">${subLbl}</span></div>
         <div class="rd-r"><div><span class="lbl">${isPaper ? 'Publication' : 'Subject'}</span><p>${escH(descT || headT)}</p></div><div class="res"><span class="lbl">Full record</span><p>${recCopy}</p></div></div>`;

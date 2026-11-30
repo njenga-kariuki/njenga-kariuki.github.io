@@ -88,10 +88,10 @@ Patents and papers: six US patents, 2022 to 2026; three peer-reviewed studies in
 
 ## Independent research
 
-Stress-Testing Frontier AI for Africa · November 2026 · 15 min read · 24 min audio
+Stress-Testing Frontier AI for Africa · November 2026
 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%.
 - Essay: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/
-- 20-page working paper (v1.1): https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/
+- Working paper: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/
 - Open kit: https://github.com/afrival/afrival-study-2026
 - Zenodo DOI: https://doi.org/10.5281/zenodo.24658654
 - Part 1: Africa’s Hidden AI Bottleneck — https://njenga.ai/writing/africa-ai-bottleneck/
