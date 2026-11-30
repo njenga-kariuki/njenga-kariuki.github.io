@@ -34,7 +34,7 @@
     <link href="https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/" rel="alternate" type="text/html"/>
     <id>https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/</id>
     <updated>2026-11-29T17:15:00Z</updated>
-    <summary>20-page technical working paper (v1.1) with all 28-model tables, confidence intervals, 7-maker calibrated local-language fluency audit, 10-language speech recognition on 956 native recordings, USSD latency, SMS economics, and low-cost RLVR/GEPA adaptation study. Permanent DOI: https://doi.org/10.5281/zenodo.24658654. Hugging Face: https://huggingface.co/datasets/AfriVal/afrival-study-2026.</summary>
+    <summary>Technical working paper (v1.1) with all 28-model tables, confidence intervals, 7-maker calibrated local-language fluency audit, 10-language speech recognition on 956 native recordings, USSD latency, SMS economics, and low-cost RLVR/GEPA adaptation study. Permanent DOI: https://doi.org/10.5281/zenodo.24658654. Hugging Face: https://huggingface.co/datasets/AfriVal/afrival-study-2026.</summary>
     <link rel="enclosure" href="https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf" type="application/pdf" length="1488677"/>
     <category term="Working Paper"/>
     <category term="African AI Benchmarks"/>
