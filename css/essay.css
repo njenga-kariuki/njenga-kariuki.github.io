@@ -49,7 +49,7 @@
 .es-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: var(--f13); color: var(--gray); font-variant-numeric: lining-nums tabular-nums; }
 .es-kicker .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; }
 .es-kicker .sep { color: var(--line); }
-.es-h1 { margin-top: clamp(12px, 1.4vw, 18px); font-size: clamp(34px, 3.5vw + 10px, 54px); line-height: 1.03; letter-spacing: -0.032em; font-weight: 400; max-width: 15ch; }
+.es-h1 { margin-top: clamp(12px, 1.4vw, 18px); font-size: clamp(30px, 2.4vw + 17px, 48px); line-height: 1.06; letter-spacing: -0.028em; font-weight: 400; max-width: 15ch; text-wrap: balance; }
 .es-standfirst { margin-top: clamp(16px, 1.8vw, 24px); max-width: 38em; font-size: clamp(18px, 0.7vw + 15px, 21px); line-height: 1.48; letter-spacing: -0.008em; color: var(--ink-2); }
 
 /* Documentary stage photograph */
@@ -161,9 +161,9 @@
 @media (hover: none) {
   .sec-link { opacity: .45; }
 }
-.es-h2 { margin-top: 10px; font-size: clamp(26px, 1.8vw + 17px, 34px); line-height: 1.14; letter-spacing: -0.022em; font-weight: 400; color: var(--ink); }
+.es-h2 { margin-top: 10px; font-size: clamp(22px, 1.3vw + 14.5px, 32px); line-height: 1.16; letter-spacing: -0.02em; font-weight: 400; color: var(--ink); }
 .es-h2-wrap + p { margin-top: 22px; }
-.es-h3 { margin-top: clamp(32px, 3.6vw, 44px); font-size: clamp(20px, 0.7vw + 17px, 23px); line-height: 1.25; letter-spacing: -0.014em; font-weight: 500; color: var(--ink); }
+.es-h3 { margin-top: clamp(32px, 3.6vw, 44px); font-size: clamp(18.5px, 0.45vw + 16.5px, 22px); line-height: 1.25; letter-spacing: -0.014em; font-weight: 500; color: var(--ink); }
 .es-h3 + p { margin-top: 12px; }
 
 .es-num-list { margin-top: 18px; display: grid; gap: 14px; counter-reset: nlist; }
