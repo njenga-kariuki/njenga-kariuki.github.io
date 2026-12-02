@@ -1,12 +1,49 @@
 ---
 title: "Stress-Testing Frontier AI for Africa"
-subtitle: "1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%."
+subtitle: "1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%."
 author: "Njenga Kariuki"
 date: "2026-11-29"
-updated: "2026-11-30"
+updated: "2026-12-02"
 url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/"
 audio_url: "https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3"
 audio_duration: "23:48"
+part_1: "https://njenga.ai/writing/africa-ai-bottleneck/"
+working_paper_url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/"
+working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
+doi: "10.5281/zenodo.24658654"
+doi_url: "https://doi.org/10.5281/zenodo.24658654"
+replication_kit: "https://github.com/afrival/afrival-study-2026"
+huggingface_dataset: "https://huggingface.co/datasets/AfriVal/afrival-study-2026"
+reading_time: "15 min"
+word_count: 3449
+topics:
+  - Africa AI
+  - African AI benchmarks
+  - Frontier AI evaluation
+  - AfriVal
+  - Multilingual LLM evaluation
+  - Swahili AI
+  - Hausa AI
+  - Yoruba AI
+  - Igbo AI
+  - isiZulu AI
+  - Kinyarwanda AI
+  - Amharic AI
+  - African speech recognition
+  - Whisper African languages
+  - USSD and SMS AI economics
+  - AI fluency audit
+  - Open-weight model post-training
+  - RLVR fine-tuning
+---
+
+---
+title: "Stress-Testing Frontier AI for Africa"
+subtitle: "1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%."
+author: "Njenga Kariuki"
+date: "2026-11-29"
+updated: "2026-12-02"
+url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/"
 part_1: "https://njenga.ai/writing/africa-ai-bottleneck/"
 working_paper_url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/"
 working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
@@ -41,15 +78,15 @@ topics:
 
 *Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
 
-> 1 of 28 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 23 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
+> 1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
 
-![1 of 28 AI models passed all three tests under African working conditions. The one that passed text, local language, and phone calls was too slow for USSD.](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/field-plate-28-models.png)
+![1 of 29 AI models passed all three tests under African working conditions. The one that passed text, local language, and phone calls was too slow for USSD.](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/field-plate-29-models.png)
 
-**The 28-model field plate · Cumulative survival across three African tests and USSD speed (≥ 80% on tests 1–3; ≤ 10s/screen on USSD)**
-- **Test 1 — Text tasks (180 tasks: chat, SMS, USSD):** **9 of 28** models passed at ≥ 80% (5 passed ≥ 90% before language grading; best: Gemini 4 Neon at 98%).
-- **+ Test 2 — Local language (90 SMS notices in Amharic, Yoruba, and Kinyarwanda):** **4 of 28** still standing. Muse Ember passed 90% of text tasks at US$1.64/1k but fell to 23% on local language (40 → 3 on the 45-task language audit; one passing reply addressed a pregnant woman as “not pregnant”).
-- **+ Test 3 — Phone calls (35 noisy calls in Hausa and Swahili):** **1 of 28** passed all 3 (Gemini 4 Neon: 98% text, 91% local language, 91% phone calls). 23 of 28 fell below 50% on at least one of tests 1–3; **0 of 12** open-weight models passed any of tests 1–3. Strong transcript-route models dropped 34–57 pts vs. text.
-- **+ USSD speed (≤ 10s median per screen):** **0 of 28** also stayed within 10s on USSD. Gemini 4 Neon took a median 12.7s/screen before any network delay (operators typically drop at 10–15s). **The right architecture is a router, not one model.**
+**The 29-model field plate · Cumulative survival across three African tests and USSD speed (≥ 80% on tests 1–3; ≤ 10s/screen on USSD)**
+- **Test 1 — Text tasks (180 tasks: chat, SMS, USSD):** **9 of 29** models passed at ≥ 80% (5 passed ≥ 90% before language grading; best: Gemini 4 Neon at 98%).
+- **+ Test 2 — Local language (90 SMS notices in Amharic, Yoruba, and Kinyarwanda):** **4 of 29** still standing. Muse Ember passed 90% of text tasks at US$1.64/1k but fell to 23% on local language (40 → 3 on the 45-task language audit; one passing reply addressed a pregnant woman as “not pregnant”).
+- **+ Test 3 — Phone calls (35 noisy calls in Hausa and Swahili):** **1 of 29** passed all 3 (Gemini 4 Neon: 98% text, 91% local language, 91% phone calls). 24 of 29 fell below 50% on at least one of tests 1–3; **0 of 13** open-weight models passed any of tests 1–3. Strong transcript-route models dropped 34–57 pts vs. text.
+- **+ USSD speed (≤ 10s median per screen):** **0 of 29** also stayed within 10s on USSD. Gemini 4 Neon took a median 12.7s/screen before any network delay (operators typically drop at 10–15s). **The right architecture is a router, not one model.**
 - **Post-training:** US$9.38 of on-policy RL lifted a 3.4B-active open model (Inkling-2-Mini) from 47% → 70% on text workflows (74% with optimized prompt), beating an untuned 27B model (62%), while local-language fluency did not move.
 
 ---
@@ -58,7 +95,7 @@ In [Part 1](https://njenga.ai/writing/africa-ai-bottleneck/) I argued that Afric
 
 So I built a small one, with US$1,500 of my own money.[^cost] It asks two questions. Can today's AI models do the everyday work that drives our economies? And can a small team cheaply train an open model to do it?
 
-The short answer to both is: partly, and less than the scores suggest. The best model passed 98% of 180 text tasks across chat, SMS and USSD. Once the language of the passing replies was graded, a low-cost model that had passed 40 of 45 tasks passed 3. When the same tasks arrived as a phone call, strong models that had to work from a transcript lost 34 to 57 points. Only one of the 28 models passed at least 80% on text tasks, outbound notices and phone calls alike.
+The short answer to both is: partly, and less than the scores suggest. The best model passed 98% of 180 text tasks across chat, SMS and USSD. Once the language of the passing replies was graded, a low-cost model that had passed 40 of 45 tasks passed 3. When the same tasks arrived as a phone call, strong models that had to work from a transcript lost 34 to 57 points. Only one of the 29 models passed at least 80% on text tasks, outbound notices and phone calls alike.
 
 On training, the picture is just as split. US$10 of training lifted a small open model from 47% to 70% on text tasks, while its local-language writing stayed as weak as before.
 
@@ -68,7 +105,7 @@ This study is a structured first measure, not yet a definitive industry benchmar
 
 I built 30 simulated services across ten African countries and six sectors: mobile money, primary health, farming, public services, education and small-business trade. Their rules and safety protocols come from public regulations and clinical guidance. Their names, fees and some of their limits are invented, so no model can have memorized them.
 
-I gave 28 models, 16 closed and 12 with open weights, the same 180 private text tasks: 60 over chat, 60 over USSD and 60 over SMS, across ten languages: Swahili, Hausa, Yoruba, Igbo, isiZulu, Kinyarwanda and Amharic, alongside English, French and Arabic. In each task the model talks with a customer over several turns, looks up records, takes an action and replies within the limits of the channel. Automated checks grade the records it fetched, the action it took, the facts it had to state, the character limit and the language. Every task ran three times, and it counts as passed only if all three runs pass.
+I gave 29 models, 16 closed and 13 with open weights, the same 180 private text tasks: 60 over chat, 60 over USSD and 60 over SMS, across ten languages: Swahili, Hausa, Yoruba, Igbo, isiZulu, Kinyarwanda and Amharic, alongside English, French and Arabic. In each task the model talks with a customer over several turns, looks up records, takes an action and replies within the limits of the channel. Automated checks grade the records it fetched, the action it took, the facts it had to state, the character limit and the language. Every task ran three times, and it counts as passed only if all three runs pass.
 
 On that test, Google's Gemini 4 Neon passed 98% of the tasks. Five models passed at least 90%. One of the five was Meta's Muse Ember, at US$1.64 per 1,000 tasks, about 35 times cheaper than Gemini 4 Neon.
 
@@ -93,7 +130,7 @@ The same failures showed up in Igbo and isiZulu as well.
 
 Two things make a text test look more solved than it is. First, each task hands the model a short handbook, about 5,500 characters, inside the prompt. That tests whether a model can follow rules it has just been given, and strong models already can. On a recent test of English retail and telecom service tasks, the best model passed 96 to 99% on a single run. On a banking test that spreads the rules across about 700 documents, the top published score is near 51%. Second, the automated checks confirm that a reply is in the right language and states the right facts. They cannot tell whether a customer could understand it.
 
-To measure that gap, I used a panel of seven reader models from seven makers, and no model graded a reply from its own maker. The panel is validated against human translation-quality scores in three languages, Amharic, Yoruba and Kinyarwanda, so I make language-quality claims only there. I first tested it on 18 replies of known quality: it gave fluent replies 90 out of 100 on average, and replies with a planted reversal of meaning 10. Then it graded every passing result on the 45 text tasks in those three languages: 961 in all, from the 28 models and the training study. A reply needed 80 to count as understandable.
+To measure that gap, I used a panel of seven reader models from seven makers, and no model graded a reply from its own maker. The panel is validated against human translation-quality scores in three languages, Amharic, Yoruba and Kinyarwanda, so I make language-quality claims only there. I first tested it on 18 replies of known quality: it gave fluent replies 90 out of 100 on average, and replies with a planted reversal of meaning 10. Then it graded every passing result on the 45 text tasks in those three languages: 989 in all, from the 29 models and the training study. A reply needed 80 to count as understandable.
 
 *[Figure 1: Language audit on 45 text tasks in Amharic, Yoruba and Kinyarwanda — exact 3-run calibrated counts: Gemini 4 Neon 45 → 38, Claude Fable 5.2 44 → 38, Muse Ember 40 → 3, DeepSeek V4.1 Flash 33 → 12, Kimi K3.1 Pro 30 → 10, Qwen3.8 27B 20 → 0.]*
 
@@ -117,15 +154,15 @@ I did not average them. An average invents weights and hides the failure that ma
 | **Outbound notices** | 90 notices | One-way SMS alerts in Amharic, Yoruba and Kinyarwanda, graded on clear local-language reading (e.g., a clinic or loan reminder). |
 | **Phone calls** | 35 tasks | The same multi-turn workflows when the customer calls in over a noisy line in Hausa or Swahili instead of writing. |
 
-*[Figure 2: 1 of 28 models (Gemini 4 Neon, weakest 91%) cleared 80% on all three measures; 4 landed between 51% and 73%; 23 fell below 50% on at least one.]*
+*[Figure 2: 1 of 29 models (Gemini 4 Neon, weakest 91%) cleared 80% on all three measures; 4 landed between 51% and 73%; 24 fell below 50% on at least one.]*
 
-Only one of the 28 models passed at least 80% on all three: Gemini 4 Neon, whose weakest result was 91%. Twenty-three fell below 50% on at least one, among them Claude Opus 5.5 (40%), GPT-6.2 Astra (37%), Muse Wonder (34%) and Muse Ember (23%). The best open-weight model reached 37%.
+Only one of the 29 models passed at least 80% on all three: Gemini 4 Neon, whose weakest result was 91%. Twenty-four fell below 50% on at least one, among them Claude Opus 5.5 (40%), GPT-6.2 Astra (37%), Muse Wonder (34%) and Muse Ember (23%). The best open-weight model reached 37%.
 
 One reason Google's models hold the top spots is audio access: only Google's four models accepted audio directly when I ran the tests, while every other model had to work from a transcript.
 
-Leading global leaderboards measure general reasoning well, but rankings shift when the work moves into African channels and languages. On the Artificial Analysis Intelligence Index, a widely cited global benchmark, GPT-6.2 Astra ranks second among the models I tested, yet fourteenth on my text tasks at 69%. Claude Fable 5.2 ranks first on that index, passes 93% of text tasks and 92% of notices, and falls to 51% when the customer speaks instead of writes. Muse Ember ranks fourteenth on the index and joint fourth on text tasks.
+Leading global leaderboards measure general reasoning well, but rankings shift when the work moves into African channels and languages. On the Artificial Analysis Intelligence Index, a widely cited global benchmark, GPT-6.2 Astra ranks second among the models I tested, yet fourteenth on my text tasks at 69%. Claude Fable 5.2 ranks first on that index, passes 93% of text tasks and 92% of notices, and falls to 51% when the customer speaks instead of writes. Muse Ember ranks fifteenth on the index and joint fourth on text tasks.
 
-*[Figure 3: Global rankings shift on African work — Artificial Analysis Intelligence Index vs. 180 text tasks (n = 25, Spearman ρ = 0.67). GPT-6.2 Astra: 2nd → 14th; Claude Sonnet 5.5: 7th → 17th; Muse Ember: 14th → 4th=; Muse Wonder: 11th → 4th=.]*
+*[Figure 3: Global rankings shift on African work — Artificial Analysis Intelligence Index vs. 180 text tasks (n = 26, Spearman ρ = 0.67). GPT-6.2 Astra: 2nd → 14th; Claude Sonnet 5.5: 7th → 18th; Muse Ember: 15th → 4th=; Muse Wonder: 11th → 4th=.]*
 
 Two quieter traps sit inside these rankings. The first is the reasoning setting. Moving from the lowest setting to the provider's default lifted 12 of 17 models significantly, including Kimi K3.1 Pro by 57 points to 78%, Qwen3.8 27B by 54 points to 62%, and DeepSeek V4.1 Flash by 53 points to 73%, at US$1.03 per 1,000 tasks. Anyone testing open models with reasoning off is reading an old map.
 
@@ -135,7 +172,7 @@ The second is the customer's own language and style, which cost mid-ranked model
 
 Across much of Africa, the front door to a service is not a chat window. It is a phone call. I tested it in two steps.
 
-The first was speech recognition on real speech: 956 recordings of native speakers from public datasets, in all ten languages, run through ten speech-recognition systems and four models that accept audio. The second was the 35 phone-call tasks. Their callers are synthetic voices on a noisy phone line, used only in Hausa and Swahili, the two languages where the synthetic speech proved as hard for recognizers as the real recordings. Each model had to understand the caller and act, and its replies stayed in text. I ran 52 combinations of model and listening route.
+The first was speech recognition on real speech: 956 recordings of native speakers from public datasets, in all ten languages, run through ten speech-recognition systems and four models that accept audio. The second was the 35 phone-call tasks. Their callers are synthetic voices on a noisy phone line, used only in Hausa and Swahili, the two languages where the synthetic speech proved as hard for recognizers as the real recordings. Each model had to understand the caller and act, and its replies stayed in text. I ran 54 combinations of model and listening route.
 
 *[Figure 4: Word error rate on 956 real native recordings across 10 languages — best system tested vs. Whisper large-v3.]*
 
@@ -149,7 +186,7 @@ The first was speech recognition on real speech: 956 recordings of native speake
 
 The failures have one main cause. Among the twelve strongest models working from transcripts, 85% of failed runs (570 of 671) never found the customer's record, most often because the transcript had garbled a reference code: CLN-NG-55 arrived as “CLM NG 57”. The lesson for call centers is architectural. Identify callers by their phone number, a keypad entry or a fuzzy match, not by asking them to read a code aloud.
 
-**A fully local, open voice stack scored zero.** Meta's open-weight MMS-1B recognizer beat Whisper large-v3 by 27 to 65 points on Amharic, Yoruba, Hausa and Swahili, but it writes out sounds without formatting numbers or codes. Paired with each open-weight model, all 12 local stacks passed none of the 35 tasks. Even behind a paid speech-to-text service, the best open-weight model, Kimi K3.1 Pro, passed 37%.
+**A fully local, open voice stack scored zero.** Meta's open-weight MMS-1B recognizer beat Whisper large-v3 by 27 to 65 points on Amharic, Yoruba, Hausa and Swahili, but it writes out sounds without formatting numbers or codes. Paired with each open-weight model, all 13 local stacks passed none of the 35 tasks. Even behind a paid speech-to-text service, the best open-weight model, Kimi K3.1 Pro, passed 37%.
 
 One finding surfaced only because the recordings were real. Gemini 3.8 Flash refused 107 of 672 ordinary clips in the seven African languages as content-policy violations, including 43% of the Igbo clips and 25% of the isiZulu ones. It refused none of the 284 clips in English, French and Arabic. The newer Gemini 4 Neon and Gemini 4 Hydrogen refused none in any language. Regional defects like this stay invisible until someone measures them.
 
@@ -193,7 +230,7 @@ On farming, the sector it never trained on, it rose from 37% to 82%, and to 88% 
 
 ## What a benchmark people can trust would take
 
-A ministry, hospital network or bank that consults a benchmark has to trust that the model at the top works for its people. This study is enough to test 28 models, show where automated scores mislead, measure real channel costs and delays, and test a low-cost training recipe. It is not that benchmark. Five things stand between the two.
+A ministry, hospital network or bank that consults a benchmark has to trust that the model at the top works for its people. This study is enough to test 29 models, show where automated scores mislead, measure real channel costs and delays, and test a low-cost training recipe. It is not that benchmark. Five things stand between the two.
 
 | This study | A benchmark people can trust | Estimated cost |
 |---|---|---:|
@@ -214,13 +251,13 @@ If Part 1 was the argument, this is the field manual, and an open invitation.
 - **If you build African language or speech technology.** The speech results, the training recipe and the language audit are yours to use. If you are at Masakhane, Sunbird AI, Digital Umuganda or a university lab and want to co-own the native-speaker grading and the private test set for AfriVal, write to me.
 - **If you fund this field or build frontier models.** The highest-return investment in African AI today is not another demo. It is the US$15,000 to US$50,000 of human-graded, multi-channel evaluation that turns AI spending into delivery you can measure.
 
-The [technical paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf) · [DOI 10.5281/zenodo.24658654](https://doi.org/10.5281/zenodo.24658654)) has the full tables for all 28 models with confidence intervals, the reader-panel adjustment, the speech results, the training study and the cost ledger. The [code, reader-panel harness, training scripts and open tasks, with their replies and grades](https://github.com/afrival/afrival-study-2026) (also mirrored on [Hugging Face](https://huggingface.co/datasets/AfriVal/afrival-study-2026)), are released under MIT and CC BY 4.0 licenses.
+The [technical paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf) · [DOI 10.5281/zenodo.24658654](https://doi.org/10.5281/zenodo.24658654)) has the full tables for all 29 models with confidence intervals, the reader-panel adjustment, the speech results, the training study and the cost ledger. The [code, reader-panel harness, training scripts and open tasks, with their replies and grades](https://github.com/afrival/afrival-study-2026) (also mirrored on [Hugging Face](https://huggingface.co/datasets/AfriVal/afrival-study-2026)), are released under MIT and CC BY 4.0 licenses.
 
 Every number here is computed from stored transcripts by that code. I conducted this entire study in a personal capacity, funded solely by myself. I designed and directed the study with AI coding and language models from several makers, under the same rules for every maker; the [paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/#appendix-e) has the full disclosure.
 
 If you deploy AI in African markets, build local speech or language models, or want to co-fund the benchmark, I would welcome a conversation: hello@afrival.ai, or through [njenga.ai/about](https://njenga.ai/about/).
 
-[^cost]: Metered model and compute fees came to US$1,522: US$1,363.96 for the work reported here and about US$158 for an earlier pilot of the method. The [technical paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/#appendix-c) has the ledger.
+[^cost]: Metered model and compute fees came to US$1,538: US$1,379.68 for the work reported here and about US$158 for an earlier pilot of the method. The [technical paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/#appendix-c) has the ledger.
 
 ---
 
