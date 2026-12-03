@@ -4,63 +4,63 @@
   "synthesized": true,
   "model": "eleven_multilingual_v2",
   "voice_isolated": true,
-  "duration": 1427.6,
+  "duration": 1426.63,
   "chapters": [
     {
       "id": "overview",
       "num": "00",
       "title": "The short version",
       "start": 0.0,
-      "end": 108.72
+      "end": 101.42
     },
     {
       "id": "checks",
       "num": "01",
       "title": "Passing every check",
-      "start": 109.92,
-      "end": 454.55
+      "start": 102.62,
+      "end": 455.42
     },
     {
       "id": "weakest",
       "num": "02",
       "title": "The weakest link",
-      "start": 455.75,
-      "end": 616.99
+      "start": 456.62,
+      "end": 619.08
     },
     {
       "id": "phone",
       "num": "03",
       "title": "The phone call test",
-      "start": 618.19,
-      "end": 816.34
+      "start": 620.28,
+      "end": 818.74
     },
     {
       "id": "channel",
       "num": "04",
       "title": "Channel cost and speed",
-      "start": 817.54,
-      "end": 950.5
+      "start": 819.94,
+      "end": 952.9
     },
     {
       "id": "training",
       "num": "05",
       "title": "US$10 of training",
-      "start": 951.7,
-      "end": 1158.36
+      "start": 954.1,
+      "end": 1161.06
     },
     {
       "id": "benchmark",
       "num": "06",
       "title": "A trusted benchmark",
-      "start": 1159.56,
-      "end": 1287.59
+      "start": 1162.26,
+      "end": 1287.6
     },
     {
       "id": "materials",
       "num": "07",
       "title": "What to do with this",
-      "start": 1288.79,
-      "end": 1427.6
+      "start": 1288.8,
+      "end": 1426.63
     }
   ]
 }

@@ -5,7 +5,7 @@
   <link href="https://njenga.ai/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://njenga.ai/" rel="alternate" type="text/html"/>
   <id>https://njenga.ai/</id>
-  <updated>2026-12-02T18:30:00Z</updated>
+  <updated>2026-12-03T07:40:00Z</updated>
   <author>
     <name>Njenga Kariuki</name>
     <email>njenga@alumni.stanford.edu</email>
@@ -16,9 +16,9 @@
     <title>Stress-Testing Frontier AI for Africa</title>
     <link href="https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/" rel="alternate" type="text/html"/>
     <id>https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/</id>
-    <updated>2026-11-29T17:30:00Z</updated>
+    <updated>2026-12-03T07:40:00Z</updated>
     <summary>1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%.</summary>
-    <link rel="enclosure" href="https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3" type="audio/mpeg" length="17132199"/>
+    <link rel="enclosure" href="https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3" type="audio/mpeg" length="17120601"/>
     <category term="Africa AI"/>
     <category term="African AI Benchmarks"/>
     <category term="AI Evaluation"/>

@@ -3,47 +3,10 @@ title: "Stress-Testing Frontier AI for Africa"
 subtitle: "1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%."
 author: "Njenga Kariuki"
 date: "2026-11-29"
-updated: "2026-12-02"
+updated: "2026-12-03"
 url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/"
 audio_url: "https://njenga.ai/audio/stress-testing-frontier-ai-for-africa.mp3"
-audio_duration: "23:48"
-part_1: "https://njenga.ai/writing/africa-ai-bottleneck/"
-working_paper_url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/"
-working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
-doi: "10.5281/zenodo.24658654"
-doi_url: "https://doi.org/10.5281/zenodo.24658654"
-replication_kit: "https://github.com/afrival/afrival-study-2026"
-huggingface_dataset: "https://huggingface.co/datasets/AfriVal/afrival-study-2026"
-reading_time: "15 min"
-word_count: 3449
-topics:
-  - Africa AI
-  - African AI benchmarks
-  - Frontier AI evaluation
-  - AfriVal
-  - Multilingual LLM evaluation
-  - Swahili AI
-  - Hausa AI
-  - Yoruba AI
-  - Igbo AI
-  - isiZulu AI
-  - Kinyarwanda AI
-  - Amharic AI
-  - African speech recognition
-  - Whisper African languages
-  - USSD and SMS AI economics
-  - AI fluency audit
-  - Open-weight model post-training
-  - RLVR fine-tuning
----
-
----
-title: "Stress-Testing Frontier AI for Africa"
-subtitle: "1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%."
-author: "Njenga Kariuki"
-date: "2026-11-29"
-updated: "2026-12-02"
-url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/"
+audio_duration: "23:47"
 part_1: "https://njenga.ai/writing/africa-ai-bottleneck/"
 working_paper_url: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/"
 working_paper_pdf: "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf"
