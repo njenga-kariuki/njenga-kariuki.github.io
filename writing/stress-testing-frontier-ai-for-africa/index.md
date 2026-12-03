@@ -39,7 +39,7 @@ topics:
 
 # Stress-Testing Frontier AI for Africa
 
-*Essay · Njenga Kariuki · 29 November 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
+*Essay · Njenga Kariuki · 2 December 2026 · Part 2 of [Africa's Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) · 15 min read (3,449 words)*
 
 > 1 of 29 frontier and open AI models cleared 80% across what African work requires: text, local languages, and phone calls. 24 fell below 50%. Across six African economic sectors, ten languages, and four channels, this is what US$1,500 of independent testing and targeted post-training shows — and what a benchmark people can trust would take.
 

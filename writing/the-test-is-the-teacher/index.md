@@ -309,4 +309,4 @@ In [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottlen
 
 **Main essay:** [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) (7 min read): The strategic thesis behind this note, on why a shared, testable definition of good AI turns interest into demand across the five-layer stack.
 
-**Part 2 empirical study:** [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) (29 November 2026, 15 min read) — [working paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) and [open replication kit](https://github.com/afrival/afrival-study-2026).
+**Part 2 empirical study:** [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) (2 December 2026, 15 min read) — [working paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) and [open replication kit](https://github.com/afrival/afrival-study-2026).
