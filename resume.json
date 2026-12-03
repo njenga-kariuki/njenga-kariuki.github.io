@@ -302,7 +302,7 @@
   "projects": [
     {
       "name": "AfriVal: Stress-Testing Frontier AI for Africa",
-      "description": "Open benchmark kit and evaluation harness testing 28 frontier and open-weight AI models across six African sectors, ten languages, and four channels, plus a low-cost RLVR post-training study. Companion essay, working paper (DOI 10.5281/zenodo.24658654), and Hugging Face dataset.",
+      "description": "Open benchmark kit and evaluation harness testing 29 frontier and open-weight AI models across six African sectors, ten languages, and four channels, plus a low-cost RLVR post-training study. Companion essay, working paper (DOI 10.5281/zenodo.24658654), and Hugging Face dataset.",
       "url": "https://github.com/afrival/afrival-study-2026",
       "startDate": "2026-11"
     },

@@ -76,7 +76,7 @@ Managing Executive: AI; Chief AI Officer (CAIO); Chief Data and AI Officer; VP /
 
 ## Patents and Papers
 
-- [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/), Part 2 essay on stress-testing 28 AI models across 6 African sectors, 10 languages, and 4 channels, November 2026
+- [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/), Part 2 essay on stress-testing 29 AI models across 6 African sectors, 10 languages, and 4 channels, November 2026
 - [Stress-Testing Frontier AI for Africa: A Multi-Channel Study of Frontier and Open Models Across Languages, Voice, and Low-Cost Adaptation](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/), working paper (v1.2) ([PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/afrival-working-paper-2026.pdf)) & [DOI 10.5281/zenodo.24658654](https://doi.org/10.5281/zenodo.24658654), [GitHub](https://github.com/afrival/afrival-study-2026), [Hugging Face](https://huggingface.co/datasets/AfriVal/afrival-study-2026), November 2026
 - [Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/), essay & working paper ([DOI 10.5281/zenodo.24463675](https://doi.org/10.5281/zenodo.24463675)), November 2026
 - [The Test Is the Teacher](https://njenga.ai/writing/the-test-is-the-teacher/), companion technical note on how modern post-training turns tests into teachers and shapes African AI unit economics, November 2026
